@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AC Checklists — N949KC · N6189Q</title>
+<style>
+  :root{
+    --ink:#1a1d21; --muted:#6b7280; --line:#e5e7eb; --bg:#f7f7f5; --card:#fff;
+    --green:#15803d; --amber:#b45309; --red:#b91c1c; --blue:#1d4ed8;
+    --accent:#0f766e; --accent-soft:#ecfdf5;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink); background:var(--bg); font-size:15px; line-height:1.45}
+  header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  header h1{font-size:17px;margin:0;letter-spacing:.02em;white-space:nowrap}
+  header h1 small{color:var(--muted);font-weight:400}
+  .tabs{display:flex;gap:6px}
+  .tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;
+    cursor:pointer;font-size:14px}
+  .tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .tab .sub{opacity:.65;font-size:12px;margin-left:4px}
+  .spacer{flex:1}
+  .btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 11px;
+    cursor:pointer;font-size:13.5px}
+  .btn:hover{background:#f3f4f6}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{background:#0d5c56}
+  .btn:disabled{opacity:.45;cursor:default}
+  .dirty{font-size:12.5px;color:var(--amber);font-weight:600}
+  .dirty.saved{color:var(--green)}
+  main{display:grid;grid-template-columns:264px minmax(0,1fr) 320px;gap:0;align-items:start;
+    max-width:1280px;margin:0 auto}
+  aside{border-right:1px solid var(--line);padding:12px 10px;position:sticky;top:57px;
+    max-height:calc(100vh - 57px);overflow:auto}
+  .group{margin-bottom:14px}
+  .group-h{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);
+    display:flex;align-items:center;gap:6px;margin:2px 4px 5px}
+  .pill{display:inline-block;width:8px;height:8px;border-radius:50%}
+  .pill.normal{background:var(--green)} .pill.abnormal{background:var(--amber)} .pill.emergency{background:var(--red)}
+  .cl{padding:6px 10px;border-radius:8px;cursor:pointer;font-size:14px}
+  .cl:hover{background:#eceff1}
+  .cl.active{background:#e0e7ff;font-weight:600}
+  .cl .n{float:right;color:var(--muted);font-size:12px;font-weight:400}
+  section#list{padding:16px 20px 40px;min-width:0}
+  .cl-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+  .cl-head h2{margin:0;font-size:20px}
+  .cl-head .meta{color:var(--muted);font-size:13px}
+  .cl-head .actions{margin-left:auto;display:flex;gap:6px}
+  .runbar{display:flex;gap:8px;align-items:center;margin:8px 0 14px}
+  .runbar .progress{font-size:13px;color:var(--muted)}
+  .item{display:flex;gap:12px;align-items:flex-start;padding:9px 10px;border-bottom:1px solid var(--line);
+    cursor:pointer;border-radius:6px}
+  .item:hover{background:#fff}
+  .item.sel{background:var(--accent-soft);outline:1px solid #a7f3d0}
+  .item.done .it-title,.item.done .it-resp{text-decoration:line-through;opacity:.55}
+  .box{flex:0 0 auto;width:18px;height:18px;border:1.5px solid #9ca3af;border-radius:4px;margin-top:2px;
+    display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;background:#fff}
+  .item.done .box{background:var(--green);border-color:var(--green)}
+  .item .body{flex:1;min-width:0}
+  .it-title{font-weight:550}
+  .it-resp{margin-left:auto;flex:0 0 auto;text-align:right;font-weight:600;letter-spacing:.01em;
+    padding-left:16px;max-width:45%}
+  .it-note{font-size:13px;color:var(--muted);font-style:italic;margin-top:2px}
+  .item.comment{cursor:pointer}
+  .item.comment .it-title{font-weight:700;letter-spacing:.03em}
+  .item.comment .body{border-bottom:0}
+  .item.comment.note .it-title{font-weight:400;font-style:italic;color:var(--muted)}
+  .addrow{margin-top:10px;display:flex;gap:6px}
+  #editor{border-left:1px solid var(--line);padding:14px;position:sticky;top:57px;
+    max-height:calc(100vh - 57px);overflow:auto;background:#fff}
+  #editor h3{margin:0 0 10px;font-size:14px}
+  #editor label{display:block;font-size:12px;color:var(--muted);margin:10px 0 3px}
+  #editor input,#editor select,#editor textarea{width:100%;padding:7px 9px;border:1px solid var(--line);
+    border-radius:8px;font:inherit;font-size:14px;background:#fff}
+  #editor textarea{min-height:56px;resize:vertical}
+  .ed-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .hint{font-size:12.5px;color:var(--muted);margin-top:12px}
+  #gh{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
+  #gh h3{font-size:14px;margin:0 0 6px}
+  #gh .row{display:flex;gap:6px;margin-top:6px}
+  #gh input,#gh select{flex:1;min-width:0;padding:7px 9px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:13.5px}
+  #ghStatus{font-size:12.5px;color:var(--muted);margin-top:8px;white-space:pre-wrap}
+  #ghStatus.err{color:var(--red)}
+  .empty{color:var(--muted);padding:24px 8px}
+  .hidden{display:none!important}
+  @media (max-width:980px){
+    main{grid-template-columns:220px minmax(0,1fr)}
+    #editor{grid-column:1/-1;position:static;border-left:0;border-top:1px solid var(--line);max-height:none}
+  }
+  @media (max-width:640px){
+    main{grid-template-columns:1fr}
+    aside{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}
+    .it-resp{max-width:55%}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>AC Checklists <small>ForeFlight · N949KC / N6189Q</small></h1>
+  <div class="tabs" id="aircraftTabs"></div>
+  <div class="spacer"></div>
+  <span class="dirty" id="dirtyFlag"></span>
+  <button class="btn" id="importBtn" title="Import a .fmd file">Import .fmd</button>
+  <input type="file" id="importFile" accept=".fmd" class="hidden">
+  <button class="btn primary" id="exportFmdBtn" title="Export the current aircraft as .fmd for ForeFlight">Export .fmd</button>
+  <button class="btn" id="exportJsonBtn">JSON</button>
+  <button class="btn" id="exportCsvBtn">CSV</button>
+</header>
+<main>
+  <aside id="sidebar"></aside>
+  <section id="list"></section>
+  <div id="editor">
+    <div id="editPane"></div>
+    <div id="gh">
+      <h3>GitHub</h3>
+      <div class="hint" style="margin-top:0">Repo <b>gdickinson/ac_checklists</b> (private). A personal access token with <code>repo</code> scope is stored only in this browser.</div>
+      <div class="row"><input type="password" id="ghToken" placeholder="Personal access token (classic, repo scope)" autocomplete="off"></div>
+      <div class="row">
+        <select id="ghBranch"></select>
+        <button class="btn" id="ghLoadBtn">Load</button>
+      </div>
+      <div class="row">
+        <input id="ghNewBranch" placeholder="new branch name">
+        <button class="btn" id="ghBranchBtn">Create branch</button>
+      </div>
+      <div class="row">
+        <input id="ghTag" placeholder="tag, e.g. n949kc-2026-12">
+        <button class="btn" id="ghTagBtn">Tag release</button>
+      </div>
+      <div class="row"><button class="btn primary" id="ghPushBtn" style="flex:1">Push current aircraft to branch</button></div>
+      <div id="ghStatus"></div>
+    </div>
+  </div>
+</main>
+<script>
+"use strict";
+/*__EMBEDDED_DATA__*/
+
+/* ---------- ForeFlight .fmd crypto (AES-128-CBC, fixed key, IV = first 16 bytes) ---------- */
+const FF_KEY = new TextEncoder().encode('81e06e41a93f3848');
+async function ffDecrypt(buf){
+  const iv = buf.slice(0,16), data = buf.slice(16);
+  const key = await crypto.subtle.importKey('raw', FF_KEY, {name:'AES-CBC'}, false, ['decrypt']);
+  const pt = await crypto.subtle.decrypt({name:'AES-CBC', iv}, key, data);
+  return new TextDecoder().decode(pt);
+}
+async function ffEncrypt(text){
+  const iv = crypto.getRandomValues(new Uint8Array(16));
+  const key = await crypto.subtle.importKey('raw', FF_KEY, {name:'AES-CBC'}, false, ['encrypt']);
+  const ct = await crypto.subtle.encrypt({name:'AES-CBC', iv}, key, new TextEncoder().encode(text));
+  const out = new Uint8Array(16 + ct.byteLength);
+  out.set(iv, 0); out.set(new Uint8Array(ct), 16);
+  return out;
+}
+const newObjectId = () => crypto.randomUUID().replaceAll('-','');
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- state ---------- */
+const TAILS = Object.keys(EMBEDDED);           // ['N949KC','N6189Q'] in embedded order
+const state = {
+  data: JSON.parse(JSON.stringify(EMBEDDED)),    // working copies
+  aircraft: TAILS[0],
+  group: 0, subgroup: 0, checklist: 0,          // indices into payload.groups[].items[].items[]
+  selItem: -1, runMode: false, done: new Set(), dirty: false,
+  gh: { token: localStorage.getItem('ac-gh-token') || '', branch: 'main', sha: {} },
+};
+const payload = () => state.data[state.aircraft].payload;
+const subgroups = () => payload().groups.flatMap((g,gi)=>g.items.map((sg,si)=>({...sg, gi, si, cat:g.groupType})));
+function curSubgroup(){ return subgroups()[state.subgroup]; }
+function curChecklist(){ return curSubgroup().items[state.checklist]; }
+function markDirty(){ state.dirty = true; renderDirty(); saveLocal(); }
+function renderDirty(){ const el=$('#dirtyFlag'); el.textContent = state.dirty ? '● Unsaved changes' : '✓ Saved'; el.classList.toggle('saved', !state.dirty); }
+function saveLocal(){
+  try{ localStorage.setItem('ac-local-'+state.aircraft, JSON.stringify(state.data[state.aircraft])); }catch(e){}
+}
+function loadLocal(){
+  for (const t of TAILS){
+    try{ const raw = localStorage.getItem('ac-local-'+t); if(raw) state.data[t] = JSON.parse(raw); }catch(e){}
+  }
+}
+
+/* ---------- sidebar ---------- */
+function renderTabs(){
+  $('#aircraftTabs').innerHTML = TAILS.map(t=>{
+    const p = state.data[t].payload.metadata;
+    return `<button class="tab ${t===state.aircraft?'active':''}" data-tail="${t}">${t}<span class="sub">${esc(p.detail||'')}</span></button>`;
+  }).join('');
+  document.querySelectorAll('#aircraftTabs .tab').forEach(b=>b.onclick=()=>{
+    state.aircraft=b.dataset.tail; state.subgroup=0; state.checklist=0; state.selItem=-1; state.done=new Set();
+    renderAll();
+  });
+}
+function renderSidebar(){
+  const subs = subgroups();
+  let html = '';
+  let lastCat = null;
+  subs.forEach((sg, idx)=>{
+    if(sg.cat !== lastCat){
+      html += `<div class="group-h"><span class="pill ${sg.cat}"></span>${sg.cat}</div>`;
+      lastCat = sg.cat;
+    }
+    sg.items.forEach((c, ci)=>{
+      const active = idx===state.subgroup && ci===state.checklist;
+      html += `<div class="cl ${active?'active':''}" data-sg="${idx}" data-cl="${ci}">${esc(c.title)}<span class="n">${c.items.length}</span></div>`;
+    });
+  });
+  $('#sidebar').innerHTML = html;
+  document.querySelectorAll('#sidebar .cl').forEach(el=>el.onclick=()=>{
+    state.subgroup=+el.dataset.sg; state.checklist=+el.dataset.cl; state.selItem=-1; state.done=new Set();
+    renderSidebar(); renderList(); renderEditPane();
+  });
+}
+
+/* ---------- checklist items ---------- */
+function itemKind(it){
+  if(it.type === 'comment') return it.title ? 'header' : 'note';
+  return 'check';
+}
+function renderList(){
+  const sg = curSubgroup(), cl = curChecklist();
+  if(!cl){
+    $('#list').innerHTML = '<div class="empty">No checklists in this group yet.</div><div class="addrow"><button class="btn" id="addClBtn2">+ Checklist</button></div>';
+    $('#addClBtn2').onclick = ()=>{
+      const t = prompt('New checklist name:'); if(!t || !t.trim()) return;
+      sg.items.push({title:t.trim(), objectId:newObjectId(), items:[]});
+      state.checklist = 0; state.selItem=-1; markDirty(); renderAll();
+    };
+    return;
+  }
+  const doneCount = cl.items.filter((_,i)=>state.done.has(i)).length;
+  let html = `<div class="cl-head"><h2>${esc(cl.title)}</h2>
+    <span class="meta">${esc(sg.title)} · ${sg.cat} · ${cl.items.length} items</span>
+    <span class="actions">
+      <button class="btn" id="runBtn">${state.runMode?'Exit run mode':'▶ Run checklist'}</button>
+      <button class="btn" id="renameClBtn">Rename</button>
+      <button class="btn" id="delClBtn">Delete</button>
+    </span></div>
+    <div class="runbar"><span class="progress">${state.runMode?`${doneCount} / ${cl.items.length} done`:'Click an item to edit it.'}</span>
+    ${state.runMode?'<button class="btn" id="resetRunBtn">Reset checks</button>':''}
+    <button class="btn" id="addClBtn">+ Checklist</button></div>`;
+  cl.items.forEach((it,i)=>{
+    const kind = itemKind(it);
+    const sel = i===state.selItem ? ' sel':'';
+    const done = state.done.has(i) ? ' done':'';
+    if(kind==='check'){
+      html += `<div class="item${sel}${done}" data-i="${i}">
+        <span class="box">${state.done.has(i)?'✓':''}</span>
+        <span class="body"><span class="it-title">${esc(it.title||'')}</span>
+        ${it.note?`<div class="it-note">${esc(it.note)}</div>`:''}</span>
+        <span class="it-resp">${esc(it.detail||'')}</span></div>`;
+    } else if(kind==='header'){
+      html += `<div class="item comment${sel}" data-i="${i}"><span class="body"><span class="it-title">${esc(it.title||'')}</span>
+        ${it.detail?`<div class="it-note">${esc(it.detail)}</div>`:''}</span></div>`;
+    } else {
+      html += `<div class="item comment note${sel}" data-i="${i}"><span class="body"><span class="it-title">${esc(it.detail||'')}</span></span></div>`;
+    }
+  });
+  html += `<div class="addrow">
+    <button class="btn" id="addCheckBtn">+ Check item</button>
+    <button class="btn" id="addDetailBtn">+ Detail / header</button></div>`;
+  $('#list').innerHTML = html;
+  document.querySelectorAll('#list .item').forEach(el=>el.onclick=()=>{
+    const i = +el.dataset.i;
+    if(state.runMode && itemKind(cl.items[i])==='check'){ toggleDone(i); return; }
+    state.selItem = i; renderList(); renderEditPane();
+  });
+  $('#runBtn').onclick = ()=>{ state.runMode=!state.runMode; if(!state.runMode) state.done=new Set(); renderList(); };
+  const rb = $('#resetRunBtn'); if(rb) rb.onclick = ()=>{ state.done=new Set(); renderList(); };
+  $('#renameClBtn').onclick = ()=>{
+    const t = prompt('Checklist name:', cl.title); if(t && t.trim()){ cl.title=t.trim(); markDirty(); renderSidebar(); renderList(); }
+  };
+  $('#delClBtn').onclick = ()=>{
+    if(!confirm(`Delete checklist "${cl.title}"?`)) return;
+    sg.items.splice(state.checklist,1); state.checklist=Math.max(0,state.checklist-1); state.selItem=-1; markDirty(); renderAll();
+  };
+  $('#addClBtn').onclick = ()=>{
+    const t = prompt('New checklist name:'); if(!t || !t.trim()) return;
+    sg.items.push({title:t.trim(), objectId:newObjectId(), items:[]});
+    state.checklist = sg.items.length-1; state.selItem=-1; markDirty(); renderAll();
+  };
+  $('#addCheckBtn').onclick = ()=>addItem('check');
+  $('#addDetailBtn').onclick = ()=>addItem('comment');
+}
+function toggleDone(i){ state.done.has(i)?state.done.delete(i):state.done.add(i); renderList(); }
+function addItem(kind){
+  const cl = curChecklist();
+  const it = kind==='check'
+    ? {title:'New item', detail:'', objectId:newObjectId()}
+    : {title:'New header', type:'comment', objectId:newObjectId()};
+  cl.items.push(it); state.selItem = cl.items.length-1; markDirty(); renderSidebar(); renderList(); renderEditPane();
+}
+
+/* ---------- edit pane ---------- */
+function renderEditPane(){
+  const cl = curChecklist();
+  if(!cl){ $('#editPane').innerHTML = '<h3>Checklist</h3><div class="hint">This group has no checklists yet — add one from the list pane.</div>'; return; }
+  const it = state.selItem>=0 ? cl.items[state.selItem] : null;
+  const md = payload().metadata;
+  let html = `<h3>Checklist</h3>
+    <label>Title</label><input id="edClTitle" value="${esc(cl?cl.title:'')}">
+    <label>Aircraft detail (make &amp; model)</label><input id="edDetail" value="${esc(md.detail||'')}">
+    <label>Tail number</label><input id="edTail" value="${esc(md.tailNumber||'')}">
+    <label>File name</label><input id="edName" value="${esc(md.name||'')}" placeholder="(blank = tail number)">`;
+  if(it){
+    const kind = itemKind(it);
+    html += `<h3 style="margin-top:16px">Item ${state.selItem+1} of ${cl.items.length}</h3>
+      <label>Type</label><select id="edType">
+        <option value="check" ${kind==='check'?'selected':''}>Check (title + response)</option>
+        <option value="comment" ${kind!=='check'?'selected':''}>Detail / header (no checkbox)</option>
+      </select>
+      <label>Title / challenge</label><input id="edTitle" value="${esc(it.title||'')}">
+      <label>Response</label><input id="edResp" value="${esc(it.detail||'')}">
+      <label>Note (shown under the item)</label><textarea id="edNote">${esc(it.note||'')}</textarea>
+      <div class="ed-actions">
+        <button class="btn" id="edUp">↑ Move up</button>
+        <button class="btn" id="edDown">↓ Move down</button>
+        <button class="btn" id="edDup">Duplicate</button>
+        <button class="btn" id="edDel" style="color:var(--red)">Delete item</button>
+      </div>`;
+  } else {
+    html += `<div class="hint">Select an item in the list to edit it, or use “+ Check item” / “+ Detail” below the list to add one.</div>`;
+  }
+  html += `<div class="hint">Edits save to this browser automatically. Export .fmd to get a file ForeFlight can import, and commit both the .fmd and the .json to the repo.</div>`;
+  $('#editPane').innerHTML = html;
+  $('#edClTitle').onchange = e=>{ cl.title=e.target.value; markDirty(); renderSidebar(); renderList(); };
+  $('#edDetail').onchange = e=>{ md.detail=e.target.value; markDirty(); renderTabs(); };
+  $('#edTail').onchange = e=>{ md.tailNumber=e.target.value; markDirty(); renderTabs(); };
+  $('#edName').onchange = e=>{ md.name=e.target.value; markDirty(); };
+  if(!it) return;
+  $('#edTitle').oninput = e=>{ it.title=e.target.value; markDirty(); syncRowText(); };
+  $('#edResp').oninput = e=>{ it.detail=e.target.value; markDirty(); syncRowText(); };
+  $('#edNote').oninput = e=>{ it.note=e.target.value||undefined; markDirty(); syncRowText(); };
+  $('#edType').onchange = e=>{
+    if(e.target.value==='comment'){ it.type='comment'; }
+    else { delete it.type; }
+    markDirty(); renderList(); renderEditPane();
+  };
+  const move = d=>{
+    const j = state.selItem + d;
+    if(j<0 || j>=cl.items.length) return;
+    [cl.items[state.selItem], cl.items[j]] = [cl.items[j], cl.items[state.selItem]];
+    state.selItem = j; markDirty(); renderSidebar(); renderList(); renderEditPane();
+  };
+  $('#edUp').onclick = ()=>move(-1);
+  $('#edDown').onclick = ()=>move(1);
+  $('#edDup').onclick = ()=>{
+    const copy = JSON.parse(JSON.stringify(it)); copy.objectId = newObjectId();
+    cl.items.splice(state.selItem+1, 0, copy); state.selItem++; markDirty(); renderSidebar(); renderList(); renderEditPane();
+  };
+  $('#edDel').onclick = ()=>{
+    if(!confirm('Delete this item?')) return;
+    cl.items.splice(state.selItem,1); state.selItem=-1; markDirty(); renderSidebar(); renderList(); renderEditPane();
+  };
+  function syncRowText(){
+    const row = document.querySelector(`#list .item[data-i="${state.selItem}"]`);
+    if(!row) return;
+    const t = row.querySelector('.it-title'); if(t) t.textContent = it.title||'';
+    const r = row.querySelector('.it-resp'); if(r) r.textContent = it.detail||'';
+    const n = row.querySelector('.it-note'); if(n) n.textContent = it.note||'';
+  }
+}
+
+/* ---------- export / import ---------- */
+function download(name, data, type){
+  const blob = data instanceof Blob ? data : new Blob([data], {type});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href), 5000);
+}
+function containerJson(){ return JSON.stringify(state.data[state.aircraft], null, 2); }
+function b64encode(bytes){
+  // chunked: String.fromCharCode(...largeArray) can exceed the arg limit
+  let bin = '';
+  const CH = 8192;
+  for(let i=0; i<bytes.length; i+=CH) bin += String.fromCharCode.apply(null, bytes.subarray(i, i+CH));
+  return btoa(bin);
+}
+async function exportFmd(){
+  const bytes = await ffEncrypt(containerJson());
+  download(`${state.aircraft}.fmd`, new Blob([bytes], {type:'application/octet-stream'}), 'application/octet-stream');
+  state.dirty = false; renderDirty();
+}
+function exportJson(){ download(`${state.aircraft}.json`, containerJson(), 'application/json'); }
+function exportCsv(){
+  const rows = [['Group','Checklist','Type','Text','Response','Note']];
+  for(const g of payload().groups) for(const sg of g.items) for(const c of sg.items) for(const it of c.items){
+    const kind = itemKind(it);
+    rows.push([sg.title, c.title, kind==='check'?'Challenge':(it.title?'Detail':'Note'),
+      it.title||'', it.detail||'', it.note||'']);
+  }
+  const csv = rows.map(r=>r.map(v=>`"${String(v).replaceAll('"','""')}"`).join(',')).join('\n');
+  download(`${state.aircraft}.csv`, csv, 'text/csv');
+}
+$('#exportFmdBtn').onclick = exportFmd;
+$('#exportJsonBtn').onclick = exportJson;
+$('#exportCsvBtn').onclick = exportCsv;
+$('#importBtn').onclick = ()=>$('#importFile').click();
+$('#importFile').onchange = async e=>{
+  const f = e.target.files[0]; if(!f) return;
+  try{
+    const text = await ffDecrypt(await f.arrayBuffer());
+    const parsed = JSON.parse(text);
+    if(parsed.type !== 'checklist') throw new Error('not a ForeFlight checklist file');
+    if(!confirm(`Import "${f.name}" as ${state.aircraft}, replacing the current in-browser copy?`)) return;
+    state.data[state.aircraft] = parsed; state.subgroup=0; state.checklist=0; state.selItem=-1; state.done=new Set();
+    markDirty(); renderAll();
+  }catch(err){ alert('Could not import that file: ' + err.message); }
+  e.target.value = '';
+};
+
+/* ---------- GitHub (branches, tags, push) ---------- */
+const GH_REPO = 'gdickinson/ac_checklists';
+const ghHeaders = () => ({'Accept':'application/vnd.github+json', 'Authorization':'Bearer '+state.gh.token});
+function ghStatus(msg, isErr){ const el=$('#ghStatus'); el.textContent=msg; el.classList.toggle('err', !!isErr); }
+async function ghApi(path, method='GET', body){
+  const r = await fetch('https://api.github.com' + path, {
+    method, headers: ghHeaders(), body: body?JSON.stringify(body):undefined });
+  const j = await r.json().catch(()=>({}));
+  if(!r.ok) throw new Error(j.message || ('GitHub ' + r.status));
+  return j;
+}
+async function ghRefreshBranches(){
+  if(!state.gh.token){ ghStatus('Add a token to use GitHub features.'); return; }
+  try{
+    const branches = await ghApi(`/repos/${GH_REPO}/branches?per_page=100`);
+    const sel = $('#ghBranch');
+    sel.innerHTML = branches.map(b=>`<option ${b.name===state.gh.branch?'selected':''}>${esc(b.name)}</option>`).join('');
+    if(!branches.some(b=>b.name===state.gh.branch)) state.gh.branch = branches[0]?.name || 'main';
+    ghStatus(`Connected to ${GH_REPO} · ${branches.length} branch(es).`);
+  }catch(err){ ghStatus('GitHub error: ' + err.message, true); }
+}
+$('#ghToken').value = state.gh.token;
+$('#ghToken').onchange = e=>{ state.gh.token = e.target.value.trim(); localStorage.setItem('ac-gh-token', state.gh.token); ghRefreshBranches(); };
+$('#ghBranch').onchange = e=>{ state.gh.branch = e.target.value; };
+$('#ghLoadBtn').onclick = async ()=>{
+  try{
+    ghStatus('Loading from ' + state.gh.branch + '…');
+    const fmd = await ghApi(`/repos/${GH_REPO}/contents/${state.aircraft}.fmd?ref=${encodeURIComponent(state.gh.branch)}`);
+    const bytes = Uint8Array.from(atob(fmd.content.replaceAll('\n','')), c=>c.charCodeAt(0));
+    const parsed = JSON.parse(await ffDecrypt(bytes.buffer));
+    state.data[state.aircraft] = parsed; state.gh.sha[state.aircraft] = fmd.sha;
+    state.subgroup=0; state.checklist=0; state.selItem=-1; state.done=new Set(); state.dirty=false;
+    saveLocal(); renderAll(); ghStatus(`Loaded ${state.aircraft} from ${state.gh.branch} (commit ${String(fmd.sha).slice(0,7)}).`);
+  }catch(err){ ghStatus('Load failed: ' + err.message, true); }
+};
+$('#ghPushBtn').onclick = async ()=>{
+  try{
+    if(!state.gh.token){ ghStatus('Add a token first.', true); return; }
+    ghStatus('Pushing ' + state.aircraft + ' to ' + state.gh.branch + '…');
+    const fmdBytes = await ffEncrypt(containerJson());
+    const b64 = b64encode(new Uint8Array(fmdBytes));
+    let sha = state.gh.sha[state.aircraft];
+    if(!sha){
+      try{ const cur = await ghApi(`/repos/${GH_REPO}/contents/${state.aircraft}.fmd?ref=${encodeURIComponent(state.gh.branch)}`); sha = cur.sha; }catch(e){ /* new file */ }
+    }
+    const fmdRes = await ghApi(`/repos/${GH_REPO}/contents/${state.aircraft}.fmd`, 'PUT', {
+      message: `Update ${state.aircraft} checklist`, content: b64, branch: state.gh.branch, ...(sha?{sha}:{}) });
+    state.gh.sha[state.aircraft] = fmdRes.content.sha;
+    const jsonB64 = btoa(unescape(encodeURIComponent(containerJson())));
+    let jsha;
+    try{ const cur = await ghApi(`/repos/${GH_REPO}/contents/${state.aircraft}.json?ref=${encodeURIComponent(state.gh.branch)}`); jsha = cur.sha; }catch(e){}
+    await ghApi(`/repos/${GH_REPO}/contents/${state.aircraft}.json`, 'PUT', {
+      message: `Update ${state.aircraft} checklist (JSON)`, content: jsonB64, branch: state.gh.branch, ...(jsha?{sha:jsha}:{}) });
+    state.dirty = false; renderDirty(); saveLocal();
+    ghStatus(`Pushed ${state.aircraft}.fmd + .json to ${state.gh.branch}.`);
+  }catch(err){ ghStatus('Push failed: ' + err.message, true); }
+};
+$('#ghBranchBtn').onclick = async ()=>{
+  try{
+    const name = $('#ghNewBranch').value.trim(); if(!name) return;
+    const ref = await ghApi(`/repos/${GH_REPO}/git/ref/heads/${encodeURIComponent(state.gh.branch)}`);
+    await ghApi(`/repos/${GH_REPO}/git/refs`, 'POST', {ref:'refs/heads/'+name, sha:ref.object.sha});
+    state.gh.branch = name; await ghRefreshBranches(); ghStatus(`Branch ${name} created from ${ref.object.sha.slice(0,7)}.`);
+  }catch(err){ ghStatus('Branch failed: ' + err.message, true); }
+};
+$('#ghTagBtn').onclick = async ()=>{
+  try{
+    const name = $('#ghTag').value.trim(); if(!name) return;
+    const ref = await ghApi(`/repos/${GH_REPO}/git/ref/heads/${encodeURIComponent(state.gh.branch)}`);
+    await ghApi(`/repos/${GH_REPO}/git/refs`, 'POST', {ref:'refs/tags/'+name, sha:ref.object.sha});
+    ghStatus(`Tag ${name} created at ${ref.object.sha.slice(0,7)} on ${state.gh.branch}.`);
+  }catch(err){ ghStatus('Tag failed: ' + err.message, true); }
+};
+
+/* ---------- boot ---------- */
+function renderAll(){ renderTabs(); renderSidebar(); renderList(); renderEditPane(); renderDirty(); }
+loadLocal();
+renderAll();
+ghRefreshBranches();
+</script>
+</body>
+</html>
