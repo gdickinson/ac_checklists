@@ -44,5 +44,9 @@ The editor's embedded checklist data is generated from `<tail>.json`
 (see `tools/embed.py` — re-run it after editing the JSONs by hand).
 Built on the format/model code from
 [rdamazio/efis-editor](https://github.com/rdamazio/efis-editor) (Apache-2.0),
-with a new UI. Personal use for now; GitHub Pages deployment is possible
-later — `editor/index.html` is already a static file that can be served as-is.
+with a new UI. Personal use for now.
+
+This repo is published with GitHub Pages at
+https://gdickinson.github.io/ac_checklists/ — the landing page links the
+editor and the `.fmd` downloads. The Pages site is served straight from
+`main`, so it is always current; the repo remains the single source of truth.
