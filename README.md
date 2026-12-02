@@ -8,8 +8,13 @@ ForeFlight checklists for the Paramus Flying Club aircraft, under version contro
 | --- | --- | --- |
 | `N949KC.fmd` | Diamond DA40 XLS (N949KC) | 411 |
 | `N6189Q.fmd` | Cessna 172SP Skyhawk G1000 (N6189Q) | 579 |
+| `N21200.fmd` | Cessna 182T Skylane (N21200; also N8050J — the two are identical) | 340 |
 
-Canonical versions are the August 2026 exports from ForeFlight.
+Canonical versions are the August 2026 exports from ForeFlight, except
+N21200, which was converted from the paper checklist (Google Sheet
+"182T Checklist") in December 2026 and verified against the POH
+(182TPHAUS-04, Section 3). Precautionary Landing and Ditching were added
+from the POH — they were not on the paper sheet.
 
 ## Layout
 
@@ -20,7 +25,7 @@ Each aircraft has two files:
 - **`.json`** — the decrypted plaintext of the `.fmd`, pretty-printed so changes
   show up as readable diffs. Generated from the `.fmd`; do not edit by hand.
 
-To change a checklist, edit in ForeFlight (or the editor tool, once it exists),
+To change a checklist, edit in ForeFlight (or in the editor below),
 re-export the `.fmd`, and regenerate the matching `.json` from it.
 
 ## Editor
@@ -28,7 +33,7 @@ re-export the `.fmd`, and regenerate the matching `.json` from it.
 `editor/index.html` is a standalone checklist editor — open it in a browser,
 no server needed. It works on the decrypted JSON and can:
 
-- Browse and edit both aircraft's checklists (items, checklists, metadata)
+- Browse and edit all three aircraft's checklists (items, checklists, metadata)
 - Run a checklist (tap items to check them off)
 - Export back to `.fmd` (re-encrypted, importable into ForeFlight), `.json`, or `.csv`
 - Import a `.fmd` file (decrypted in the browser)

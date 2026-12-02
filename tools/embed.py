@@ -13,7 +13,7 @@ import json
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-TAILS = ["N949KC", "N6189Q"]
+TAILS = ["N949KC", "N6189Q", "N21200"]
 
 data = {}
 for tail in TAILS:
