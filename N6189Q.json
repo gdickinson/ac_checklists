@@ -1,0 +1,3549 @@
+{
+  "type": "checklist",
+  "payload": {
+    "metadata": {
+      "name": "",
+      "detail": "Cessna 172SP Skyhawk G1000 (C172)",
+      "tailNumber": "N6189Q"
+    },
+    "objectId": "e99a8cf81b224221afe476f1ec1cc852",
+    "schemaVersion": "1.0",
+    "groups": [
+      {
+        "groupType": "normal",
+        "items": [
+          {
+            "title": "Preflight",
+            "items": [
+              {
+                "title": "Maintenance & Inspections",
+                "items": [
+                  {
+                    "title": "Oil Change",
+                    "detail": "IN LAST 50 HRS",
+                    "objectId": "d76eb835f986464d896c84a344d2f7e2"
+                  },
+                  {
+                    "title": "Annual Inspection",
+                    "detail": "IN LAST 12 MOS",
+                    "objectId": "033c4345cc214a16a7bbb0b5fd00148c"
+                  },
+                  {
+                    "title": "ELT Test",
+                    "detail": "IN LAST 12 MOS",
+                    "objectId": "56bcc531e62b4e9c9b1f89d986f83bf8"
+                  },
+                  {
+                    "title": "ELT Battery",
+                    "detail": "UNEXPIRED",
+                    "objectId": "628bf86ec9a648248f03ca79925165c8",
+                    "note": "1 Hour Use or 50% Useful Life"
+                  },
+                  {
+                    "title": "Pitot/Static",
+                    "detail": "IN LAST 24 MOS",
+                    "objectId": "ad746d40686243328c9ebf1d96dfc7ab"
+                  },
+                  {
+                    "title": "Transponder",
+                    "detail": "IN LAST 24 MOS",
+                    "objectId": "a9ea9382e6f14301830d5eae86ef0853"
+                  },
+                  {
+                    "title": "Airworthiness Directives",
+                    "detail": "IN COMPLIANCE",
+                    "objectId": "ab122ad0d8fe477d97895ce403fd7adc"
+                  }
+                ],
+                "objectId": "168012bae4fd452f838b19c92cea603b"
+              },
+              {
+                "title": "Preflight Inspection",
+                "items": [
+                  {
+                    "title": "Cabin",
+                    "type": "comment",
+                    "objectId": "21e2593923cf488194b301351956f3f1"
+                  },
+                  {
+                    "title": "Squawks",
+                    "detail": "CHECK",
+                    "objectId": "4b66873864f640b68c74ffe8b1dab4a9"
+                  },
+                  {
+                    "title": "Pitot Tube Cover",
+                    "detail": "REMOVE",
+                    "objectId": "7633ec38dd344210875e87320ff24a3f",
+                    "note": "check for pitot blockage"
+                  },
+                  {
+                    "title": "Parking Brake",
+                    "detail": "SET",
+                    "objectId": "597d3f2d02644439a7ec67b4a2b99b5e"
+                  },
+                  {
+                    "title": "Pilot's Operating Handbook",
+                    "detail": "ACCESSIBLE TO PILOT",
+                    "objectId": "86ed76fe367e4bfc8b4621cc7f9579ee"
+                  },
+                  {
+                    "title": "Garmin G1000 Quick Reference Guide",
+                    "detail": "ACCESSIBLE TO PILOT",
+                    "objectId": "88a1e69f7b1e473bb1f074054fa451f8"
+                  },
+                  {
+                    "title": "AROW",
+                    "detail": "AVAILABLE",
+                    "objectId": "aea426516c7c484db8b9e0edc640897a"
+                  },
+                  {
+                    "title": "Control Wheel Lock",
+                    "detail": "REMOVE",
+                    "objectId": "908d32047a464ad7af2156f68fe8f5ea"
+                  },
+                  {
+                    "title": "Magnetos/Ignition",
+                    "detail": "OFF; KEY OUT",
+                    "objectId": "91ae7c1fcd1342b1987adf5e11605953"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "OFF",
+                    "objectId": "24e8de4ba64e4cef8050e0a54d989a65",
+                    "note": "BUS 1 and BUS 2"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "ON",
+                    "objectId": "2bc784ab62d14056a864585ba452829c",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "Primary Flight Display (PFD)",
+                    "detail": "VERIFY ON",
+                    "objectId": "529776b509e24f1e8516e3368c71ae6a"
+                  },
+                  {
+                    "title": "Tachometer",
+                    "detail": "RECORD TIME",
+                    "objectId": "15d8b79279dc4552ade67cab8a0b7d80"
+                  },
+                  {
+                    "title": "Hobbs",
+                    "detail": "RECORD TIME",
+                    "objectId": "8e6acfb9b8ef4a00a995696cf3958f88"
+                  },
+                  {
+                    "title": "FUEL QTY (L and R)",
+                    "detail": "CHECK",
+                    "objectId": "737c51f95a9c4f2eb5d90d432c16d36c"
+                  },
+                  {
+                    "title": "Gal  Remaining",
+                    "detail": "SET",
+                    "objectId": "ea97529596454cf7ac8decb3853c41b0"
+                  },
+                  {
+                    "title": "LOW FUEL",
+                    "detail": "VERIFY WARNING OFF",
+                    "objectId": "b94b50d5ab2b4e15acee683a45a2a34d"
+                  },
+                  {
+                    "title": "OIL PRESSURE ",
+                    "detail": "VERIFY WARNING ON",
+                    "objectId": "eaf5b2496801400bacb68af501732881"
+                  },
+                  {
+                    "title": "LOW VACUUM ",
+                    "detail": "VERIFY WARNING ON",
+                    "objectId": "3eb802ab3add403c96ff6ad69d730987"
+                  },
+                  {
+                    "title": "AVIONICS (BUS 1)",
+                    "detail": "CYCLE; FWD FAN ON",
+                    "objectId": "f2bd9495ca714b2fabf885359103887b"
+                  },
+                  {
+                    "title": "AVIONICS (BUS 2) ",
+                    "detail": "CYCLE; REAR FAN ON",
+                    "objectId": "270bb75b993d407c887d321fac6f8faa"
+                  },
+                  {
+                    "title": "Flaps",
+                    "detail": "LOWER",
+                    "objectId": "a67262a7b66a4bd49c3f96c9dee86e2d"
+                  },
+                  {
+                    "title": "PITOT HEAT ",
+                    "detail": "CHECK HEATING",
+                    "objectId": "a9c9f20bcfa846efbe665d13913629e7",
+                    "note": "carefully check that pitot tube is warm to the touch within 30 seconds"
+                  },
+                  {
+                    "title": "Aircraft & Cockpit Lights",
+                    "detail": "INSPECT",
+                    "objectId": "9eea8d81d0d94d1d8d7033bb28c19d13"
+                  },
+                  {
+                    "title": "LOW VOLTS ",
+                    "detail": "VERIFY WARNING ON",
+                    "objectId": "2705d2b0102247c0a0e73390c0f30538"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "OFF",
+                    "objectId": "9db0a7e5445a460ba7ff8aae627a1b8a",
+                    "note": "BUS 1 and BUS 2"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "c291ccc3bc514eaf919fdbff78c93852",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "Elevator Trim Control",
+                    "detail": "TAKEOFF",
+                    "objectId": "42781703b7304d1cb4c38817747cf9fd"
+                  },
+                  {
+                    "title": "FUEL SELECTOR Valve",
+                    "detail": "BOTH",
+                    "objectId": "e3c66a2133da40cf9a1d8ceb1951f54b"
+                  },
+                  {
+                    "title": "ALT STATIC Source",
+                    "detail": "OFF",
+                    "objectId": "b0a0928312914cd9b95f10cc3bfaef80",
+                    "note": "push full in"
+                  },
+                  {
+                    "title": "Fire Extinguisher",
+                    "detail": "GREEN & LATCHED",
+                    "objectId": "83083e95160f437ba14db25f6aa42916",
+                    "note": "verify gauge pointer in green arc"
+                  },
+                  {
+                    "title": "Empennage",
+                    "type": "comment",
+                    "objectId": "7185fe49ba2547f08a20e98ae4e8cd56"
+                  },
+                  {
+                    "title": "Additional Oil",
+                    "detail": "IN BAGGAGE",
+                    "objectId": "45c7ff7a03a74bfe9bdf5c72cf98321d"
+                  },
+                  {
+                    "title": "Baggage Door",
+                    "detail": "SECURED",
+                    "objectId": "592e14ec2b2840f8bb9441ccf814b5c3",
+                    "note": "All items secured"
+                  },
+                  {
+                    "title": "Left Fuselage",
+                    "detail": "CHECK STRUCTURE",
+                    "objectId": "ebcb5a74e4cc4075bb14c3d5f4139a67"
+                  },
+                  {
+                    "title": "Antennas",
+                    "detail": "CHECK",
+                    "objectId": "2cb5eaa11c7c497abe423e4b7bda1804"
+                  },
+                  {
+                    "title": "Rudder Gust Lock",
+                    "detail": "REMOVE",
+                    "objectId": "42d750e13a5940aca4f9d4c9ce614707",
+                    "note": "If installed"
+                  },
+                  {
+                    "title": "Tail Tiedown",
+                    "detail": "DISCONNECT",
+                    "objectId": "bc66a6cbefe24e32bc2319da3e48c973"
+                  },
+                  {
+                    "title": "Control Surfaces",
+                    "detail": "FREE & SECURE",
+                    "objectId": "88a5e85014b3496b90399cf5ec78b5a7"
+                  },
+                  {
+                    "title": "Elevator Trim Tab",
+                    "detail": "CHECK SECURITY",
+                    "objectId": "d4be4046cdbf41b6b79220242cecdaf6"
+                  },
+                  {
+                    "title": "Right Fuselage",
+                    "detail": "CHECK STRUCTURE",
+                    "objectId": "cd7fda894d19462a80e9d23de5288055"
+                  },
+                  {
+                    "title": "RIGHT WING Trailing Edge",
+                    "type": "comment",
+                    "objectId": "af8fc175833d41a49508a5239cc17913"
+                  },
+                  {
+                    "title": "Flap",
+                    "detail": "CHECK",
+                    "objectId": "377569cbdc514f05b7c96b87242339f9"
+                  },
+                  {
+                    "title": "Aileron",
+                    "detail": "CHECK",
+                    "objectId": "43b162cf5a0a42a2ab0bde9cbb35d75d"
+                  },
+                  {
+                    "title": "RIGHT WING",
+                    "type": "comment",
+                    "objectId": "26177e7c31244dec918ccffea6bb7d6f"
+                  },
+                  {
+                    "title": "Wing Tiedown",
+                    "detail": "DISCONNECT",
+                    "objectId": "5e064d19b6dc4a8aa848d5744fb78445"
+                  },
+                  {
+                    "title": "Leading Edge",
+                    "detail": "CHECK",
+                    "objectId": "67e7ba19f0f740f997dd47de34b96712"
+                  },
+                  {
+                    "title": "Main Wheel Tire",
+                    "detail": "INFLATION & TREAD",
+                    "objectId": "0da8aa30b2aa4e51a40426bcd3fc4a53",
+                    "note": "(42 PSI)"
+                  },
+                  {
+                    "title": "Brakes",
+                    "detail": "CHECK LEAKS & WEAR",
+                    "objectId": "7f3066cf1e6549fa91e6a0f4b0585316"
+                  },
+                  {
+                    "title": "Fuel Tank Sumps x5",
+                    "detail": "DRAIN SAMPLES",
+                    "objectId": "e0389155952c40e59f3ad9e768f0aa23"
+                  },
+                  {
+                    "title": "Fuel Quantity",
+                    "detail": "VERIFY VISUALLY",
+                    "objectId": "9b065216474c47d8b9a446af23ec69e4"
+                  },
+                  {
+                    "title": "Fuel Filler Cap",
+                    "detail": "SECURE AND VENT CLEAR",
+                    "objectId": "cbf5f9f149f943beb8e66076a81e2f30"
+                  },
+                  {
+                    "title": "Nose",
+                    "type": "comment",
+                    "objectId": "2ebf928e42854352b3d7498d6c6787df"
+                  },
+                  {
+                    "title": "Fuel Sump x3",
+                    "detail": "DRAIN SAMPLES",
+                    "objectId": "d564913b5e8c430e97a38b3bd8000f63",
+                    "note": "located on bottom of fuselage"
+                  },
+                  {
+                    "title": "Engine Oil Level",
+                    "detail": "CHECK",
+                    "objectId": "39d5da079a0e41a68b11c9b22eba47da",
+                    "note": "Do not operate with less than 5 quarts. Fill to 8 quarts for extended flight."
+                  },
+                  {
+                    "title": "Dipstick/Filler Cap",
+                    "detail": "GENTLY TIGHTENED",
+                    "objectId": "2fbf4db4371e4dc8b105cbc83df5cc46"
+                  },
+                  {
+                    "title": "Cowling Air Inlets",
+                    "detail": "INSPECT FOR BLOCKAGE",
+                    "objectId": "17ce2ab465624fc5a319230c74f6960f"
+                  },
+                  {
+                    "title": "Alternator Belt",
+                    "detail": "CHECK TIGHTNESS",
+                    "objectId": "e4b5362e8116493ea4827c66e9ebdb4c"
+                  },
+                  {
+                    "title": "Propeller and Spinner",
+                    "detail": "CHECK",
+                    "objectId": "dd54ebee5f8f458280d6a34aa2f381a1",
+                    "note": "No nicks and secure"
+                  },
+                  {
+                    "title": "Air Filter",
+                    "detail": "CHECK CONDITION",
+                    "objectId": "ddfb963b72f04626b587ef61f4ba0094"
+                  },
+                  {
+                    "title": "Nosewheel",
+                    "detail": "INFLATION & TREAD",
+                    "objectId": "1a87ca479c3048289596b2b440266c13",
+                    "note": "(49 PSI)"
+                  },
+                  {
+                    "title": "Strut",
+                    "detail": "CHECK INFLATION",
+                    "objectId": "f2f926fac6ea413ea02931a16dcbdf4f",
+                    "note": "~2in shown at normal ground attitude & wings level."
+                  },
+                  {
+                    "title": "Static Source Opening",
+                    "detail": "CHECK FOR BLOCKAGE",
+                    "objectId": "bcf999fb3a864bb1bd1481608b5172c3",
+                    "note": "left side of fuselage"
+                  },
+                  {
+                    "title": "Windshield",
+                    "detail": "CLEAN",
+                    "objectId": "4076505a198148dab4c1aba5ee494411"
+                  },
+                  {
+                    "title": "LEFT WING Leading Edge",
+                    "type": "comment",
+                    "objectId": "8921bee3fa4f43a885c108eb43caea8b"
+                  },
+                  {
+                    "title": "Pitot Tube",
+                    "detail": "CHECK FOR BLOCKAGE",
+                    "objectId": "89968bb358b245b28bc8e9e7ef30933f"
+                  },
+                  {
+                    "title": "Fuel Tank Vent Opening",
+                    "detail": "CHECK FOR BLOCKAGE",
+                    "objectId": "aa4ee47630ac4f47b810bf0088c7a59c"
+                  },
+                  {
+                    "title": "Stall Warning Opening",
+                    "detail": "CHECK FOR BLOCKAGE",
+                    "objectId": "c8e6b35374ff4be7969de571aa0bd331"
+                  },
+                  {
+                    "title": "Landing/Taxi Light(s)",
+                    "detail": "CHECK",
+                    "objectId": "98f242d9d905476f8cc7dc9cdd6112f8"
+                  },
+                  {
+                    "title": "LEFT WING",
+                    "type": "comment",
+                    "objectId": "fff55f19e3664255aadf604f1d5c463e"
+                  },
+                  {
+                    "title": "Wing Tiedown",
+                    "detail": "DISCONNECT",
+                    "objectId": "537e1cf3927040f3b4d63d7aa4c41d7f"
+                  },
+                  {
+                    "title": "Main Wheel Tire",
+                    "detail": "INFLATION & TREAD",
+                    "objectId": "dba2f1466d99442ebdd490889410bb63",
+                    "note": "(42 PSI)"
+                  },
+                  {
+                    "title": "Brakes",
+                    "detail": "CHECK LEAKS & WEAR",
+                    "objectId": "7072bdd1057a433aaec61b32e0e436b1"
+                  },
+                  {
+                    "title": "Fuel Tank Sump x5",
+                    "detail": "DRAIN SAMPLES",
+                    "objectId": "97bf197d1d9b4c318d421efb9d5b89cd"
+                  },
+                  {
+                    "title": "Fuel Quantity",
+                    "detail": "VERIFY VISUALLY",
+                    "objectId": "9fb310694f1d42658c5daadd47b63f1f"
+                  },
+                  {
+                    "title": "Fuel Filler Cap",
+                    "detail": "SECURE AND VENT CLEAR",
+                    "objectId": "8516d3f914ed4a6a8e7e929b64417e34"
+                  },
+                  {
+                    "title": "LEFT WING Trailing Edge",
+                    "type": "comment",
+                    "objectId": "9dc9b14914864d07bd84a2a903a7b98d"
+                  },
+                  {
+                    "title": "Aileron",
+                    "detail": "CHECK",
+                    "objectId": "27c796dc113943edadf46fe9d7aa9798"
+                  },
+                  {
+                    "title": "Flap",
+                    "detail": "CHECK",
+                    "objectId": "9eded62551974e30ba515b6babe6d993"
+                  },
+                  {
+                    "title": "Final  Walk Around",
+                    "type": "comment",
+                    "objectId": "6f5a33eb2d7a4896a757a44d9d49b4a2"
+                  },
+                  {
+                    "title": "Final Walk Around",
+                    "detail": "COMPLETE",
+                    "objectId": "cfa1739684d643d9a18cec16b978170c"
+                  }
+                ],
+                "objectId": "50aa73de785f43c39a239b23140d2362"
+              },
+              {
+                "title": "Pre-Start",
+                "items": [
+                  {
+                    "title": "Preflight Inspection",
+                    "detail": "COMPLETE",
+                    "objectId": "11098387cce14adb863c1de792faf4b6"
+                  },
+                  {
+                    "title": "Passenger Briefing",
+                    "detail": "COMPLETE",
+                    "objectId": "e5dc95c497ca4cb19e1b3ab42e852cd7"
+                  },
+                  {
+                    "title": "Seats and Seat Belts",
+                    "detail": "ADJUST AND LOCK",
+                    "objectId": "45a6507a5c84497f8a8e54b6adc7fee2"
+                  },
+                  {
+                    "title": "Brakes",
+                    "detail": "TEST AND SET",
+                    "objectId": "7cc8d84d95fa4dc08d229a0b87074500"
+                  },
+                  {
+                    "title": "Circuit Breakers",
+                    "detail": "CHECK IN",
+                    "objectId": "e7c342b2f32445d0b5517ac15b74400d"
+                  },
+                  {
+                    "title": "Electrical Equipment",
+                    "detail": "OFF",
+                    "objectId": "973f66cf056f4431832d5869c11076b8"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "OFF",
+                    "objectId": "6cc4d64f1be9411b98144872364b3e31",
+                    "note": "BUS 1 and BUS 2"
+                  },
+                  {
+                    "title": "FUEL SELECTOR Valve",
+                    "detail": "BOTH",
+                    "objectId": "abae8bc05fd54824ae316f764bede499"
+                  },
+                  {
+                    "title": "FUEL SHUTOFF Valve",
+                    "detail": "PUSHED IN",
+                    "objectId": "d5a70d80dc524c43907134660eb7a71a"
+                  }
+                ],
+                "objectId": "5f09e69f35344534bc36e5b062a2a0c1"
+              },
+              {
+                "title": "Engine Start ",
+                "items": [
+                  {
+                    "title": "Throttle Control",
+                    "detail": "OPEN 1/4 INCH",
+                    "objectId": "0a4141aaa783442fa6363e0d76d6988e"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "IDLE CUTOFF",
+                    "objectId": "b3c6f3b7a9634ba7a4f915b3770915e4"
+                  },
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "TEST",
+                    "objectId": "92cc0916a5d54c07882ceec81f1561ef",
+                    "note": "hold for 10 seconds, verify that green TEST lamp does not go off"
+                  },
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "ARM",
+                    "objectId": "7e59afb69e204bdcb8f913dd178d086c",
+                    "note": "verify that PFD comes on"
+                  },
+                  {
+                    "title": "Engine Indicating System",
+                    "detail": "CHECK PARAMETERS",
+                    "objectId": "ea386fee06e84509a81bac02e6b56551",
+                    "note": "verify no red X's through ENGINE page indicators"
+                  },
+                  {
+                    "title": "ESS BUS",
+                    "detail": ">= 24V",
+                    "objectId": "779a3f70fc2a4a2095a5a9c81514278f",
+                    "note": ""
+                  },
+                  {
+                    "title": "MAIN BUS",
+                    "detail": "< 1.5V",
+                    "objectId": "76cc6cd8c3504c058bdb72bf0dd906d6",
+                    "note": ""
+                  },
+                  {
+                    "title": "STBY BATT",
+                    "detail": "DISCHARGING",
+                    "objectId": "24a698017e574af99ef37eff2de75481",
+                    "note": ""
+                  },
+                  {
+                    "title": "STBY BATT Annunciator",
+                    "detail": "ON",
+                    "objectId": "a27ff11dae464b02aba30b51cae1859b",
+                    "note": ""
+                  },
+                  {
+                    "title": "Propeller Area",
+                    "detail": "CLEAR",
+                    "objectId": "bbea251662594acab8713546f97408b1"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "ON",
+                    "objectId": "78143d63d1674196a6682155b9581be1",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "BEACON Light",
+                    "detail": "ON",
+                    "objectId": "a751129d485b46e1bc806d089289b2e3"
+                  },
+                  {
+                    "title": "Priming Procedure (omit if engine is warm)",
+                    "objectId": "29a44a597a464f0b8af0150a883fd6f3",
+                    "type": "comment",
+                    "detail": "FUEL PUMP Switch - ON\n\nMixture Control - FULL RICH\n(until stable fuel flow is indicated - approximately 3 to 5 seconds)\n\nMixture - IDLE CUTOFF\n\nFUEL PUMP Switch - OFF"
+                  },
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "START",
+                    "objectId": "b8d56f7ba0b94c09987e1248aa6d61d1",
+                    "note": ""
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "ADVANCE SMOOTHLY TO RICH",
+                    "objectId": "36f37ab93d4c4d419fd538b648ccbbdc",
+                    "note": "when engine starts"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "55667c5055874d9db7420f04eec69448",
+                    "type": "comment",
+                    "detail": "If the engine is primed too much (flooded), place the mixture control in the IDLE CUTOFF position, open the throttle control 1/2 to full, and engage the starter motor (START). When the engine starts, advance the mixture control to the FULL RICH position and retard the throttle control promptly."
+                  },
+                  {
+                    "title": "Oil Pressure",
+                    "detail": "GREEN",
+                    "objectId": "34fec27bd2d3423faf09c3a608415c0b",
+                    "note": "In the GREEN within 30s to 60s"
+                  },
+                  {
+                    "title": "MAIN & STBY BATT",
+                    "detail": "CHARGING",
+                    "objectId": "99000b938e9542f397a0aad48c14af5f",
+                    "note": ""
+                  },
+                  {
+                    "title": "LOW VOLTS Annunciator",
+                    "detail": "OFF",
+                    "objectId": "51b4caa5bf97453a8dc23bf4ae768c78",
+                    "note": ""
+                  },
+                  {
+                    "title": "NAV Light",
+                    "detail": "ON",
+                    "objectId": "484bec09776c45d695e3a649df1e4bba"
+                  },
+                  {
+                    "title": "AVN BUS 1 & 2 Switch",
+                    "detail": "ON",
+                    "objectId": "de82e3575bfd4ba59d4e8dfa3da13fb5",
+                    "note": ""
+                  },
+                  {
+                    "title": "Flaps",
+                    "detail": "UP",
+                    "objectId": "8d24d0d1b0e94a149a3814a184bd30bd"
+                  },
+                  {
+                    "title": "Mixture",
+                    "detail": " FOR TAXI",
+                    "objectId": "f65a2530ba044c8d9cf81d5de9351a38",
+                    "note": "1200 RPM, lean to max RPM"
+                  },
+                  {
+                    "title": "Throttle",
+                    "detail": "800-1000 RPM",
+                    "objectId": "260044d328fa44d5b6240f83df92a4f8"
+                  },
+                  {
+                    "title": "Start Time",
+                    "detail": "RECORD",
+                    "objectId": "30731179bf864045a6ba0807076804eb"
+                  }
+                ],
+                "objectId": "f6192c10b21840f7bd89079a8ab2a9ca"
+              },
+              {
+                "title": "Pre-Taxi & Taxi",
+                "items": [
+                  {
+                    "title": "GPS",
+                    "detail": "VERIFY CURRENT",
+                    "objectId": "24d77d8cacc84d4ab2ea2b48576d7e1f"
+                  },
+                  {
+                    "title": "ATIS/AWOS",
+                    "detail": "OBTAIN",
+                    "objectId": "4e939b68f25349be81ef72cc436db961"
+                  },
+                  {
+                    "title": "Altimeters x2",
+                    "detail": "SET PFD/STANDBY",
+                    "objectId": "b42e5931bb6f4d5a96c601b399dee3a8"
+                  },
+                  {
+                    "title": " Flight Plan Setup",
+                    "type": "comment",
+                    "objectId": "c8e90125f66d42a5942d5cad4b11b691"
+                  },
+                  {
+                    "title": "iPad -> ADS-B Source",
+                    "detail": "CONNECTED",
+                    "objectId": "13d45c2994744dbc97e96cb33212c9d2"
+                  },
+                  {
+                    "title": "FMS/GPS Flight Plan",
+                    "detail": "AS DESIRED",
+                    "objectId": "251d528d1e354f1f9d4335062282d1a5",
+                    "note": "Verify GPS2 Available On AUX-GPS Status Page"
+                  },
+                  {
+                    "title": "Pre-Taxi Checks",
+                    "type": "comment",
+                    "objectId": "c2bf27c75d52451c85ed374c298e1d96"
+                  },
+                  {
+                    "title": "Transponder",
+                    "detail": "SET",
+                    "objectId": "89b4c0f3aab444e68488f13067dfe93b"
+                  },
+                  {
+                    "title": "Radio",
+                    "detail": "TEST",
+                    "objectId": "3b612dfb7f7f4ed395a44f2b04bcd951"
+                  },
+                  {
+                    "title": "TAXI Light",
+                    "detail": "ON; ROUTE CLEAR",
+                    "objectId": "2f25f57f8c4542789bb2306a29f6756c",
+                    "note": "Taxi light ON for all ground movement; OFF when stationary"
+                  },
+                  {
+                    "title": "Brakes",
+                    "detail": "RELEASE TEST",
+                    "objectId": "77dbb903bfcd4561b5e403fb2c5ecc9b"
+                  },
+                  {
+                    "title": "Taxi Checks",
+                    "type": "comment",
+                    "objectId": "b4249ec108834bb5b043fc772e47394d"
+                  },
+                  {
+                    "title": "Compass",
+                    "detail": "CHECK",
+                    "objectId": "8f66329af52a4fae9ad04a16950fc126",
+                    "note": "Moves freely; increases w/ right turns, decreases w/ left turns"
+                  },
+                  {
+                    "title": "Attitude Indicator",
+                    "detail": "CHECK",
+                    "objectId": "0533021f8bf54f5fab4f355c1d301499",
+                    "note": "Banks with turn"
+                  },
+                  {
+                    "title": "Turn Coordinator",
+                    "detail": "CHECK",
+                    "objectId": "1f651b5f03754ebe85d0e61767dfd79a",
+                    "note": "Banks with turn; slip/skid moves opposite to turn"
+                  },
+                  {
+                    "title": "Heading Indicator",
+                    "detail": "CHECK",
+                    "objectId": "8b4a5a2c372a4752be4b0e7305500807",
+                    "note": " Increases w/ right turns, decreases w/ left turns"
+                  }
+                ],
+                "objectId": "e2239dd99b4b4571b2c7c58b0a726930"
+              },
+              {
+                "title": "Run-Up",
+                "items": [
+                  {
+                    "title": "(C)ontrols",
+                    "type": "comment",
+                    "objectId": "7bec893ae8814a5a84f612a995f2c6bd"
+                  },
+                  {
+                    "title": "Parking Brake",
+                    "detail": "SET",
+                    "objectId": "e724aa413ab54de8a211d80c89d05854"
+                  },
+                  {
+                    "title": "Flight Controls",
+                    "detail": "FREE AND CORRECT",
+                    "objectId": "a330fa0ae20e4fbfbaaaac4eb4ef83ac"
+                  },
+                  {
+                    "title": "(I)nstruments",
+                    "type": "comment",
+                    "objectId": "f8d7e60e8ee74299847678a1eb11d251"
+                  },
+                  {
+                    "title": "Flight Instruments",
+                    "detail": "NO RED X'S",
+                    "objectId": "7887aef713214cc088c0adb6d992693e",
+                    "note": "AIRSPEED INDICATOR - 0\nATTITUDE INDICATOR - Erect, stable & aligned w/ horizon\nALTIMETER - Within 75ft of field elevation\nVSI - 0\nHEADING INDICATOR - Matches magnetic compass"
+                  },
+                  {
+                    "title": "Standby Flight Instruments",
+                    "detail": "CROSS CHECK",
+                    "objectId": "04119b23547846618bb1c35e5191a90b",
+                    "note": ""
+                  },
+                  {
+                    "title": "AP/FD",
+                    "detail": "TEST",
+                    "objectId": "b37409de17ba433188d167a6f2f7ed34",
+                    "note": "HDG Bug - Set\nALT SEL - Set\nAP button - Set\nHDG Bug changes - Check roll movement\nVS Mode changes - Check pitch movement\nFLIGHT CONTROLS - Check AP can be overpowered\n\nAP Trim Disconnect - Visual & aural alert heard\nFD - Turn off"
+                  },
+                  {
+                    "title": "Electric Trim",
+                    "detail": "TEST",
+                    "objectId": "b31c39fe49844cdcb2fdadda9fda1369"
+                  },
+                  {
+                    "title": "(G)as",
+                    "type": "comment",
+                    "objectId": "bac03498f9d14582985efd992b8419f8"
+                  },
+                  {
+                    "title": "FUEL SELECTOR Valve",
+                    "detail": "CONFIRM BOTH",
+                    "objectId": "9f2e3f274e294e76984b8257557be4e4"
+                  },
+                  {
+                    "title": "Mixture ",
+                    "detail": "RICH",
+                    "objectId": "9d1e86e0241c41ed9b205ddf8feb4491"
+                  },
+                  {
+                    "title": "(A)ttitude",
+                    "type": "comment",
+                    "objectId": "85a6981a144e46709ec4b527232a9a94"
+                  },
+                  {
+                    "title": "Trim ",
+                    "detail": "SET FOR TAKEOFF",
+                    "objectId": "5587176fa9b244dd94a87daf398c4c60"
+                  },
+                  {
+                    "title": "(R)un-up",
+                    "type": "comment",
+                    "objectId": "911660bedcb44d8e9396a2a9a9ca81e6"
+                  },
+                  {
+                    "title": "Throttle ",
+                    "detail": "1800 RPM",
+                    "objectId": "836095592da7401b8fdcbdae7d9afa42"
+                  },
+                  {
+                    "title": "MAGNETOS (150/50)",
+                    "detail": "CHECK",
+                    "objectId": "80ef6518969f4cfab8b54fd0c41a6045",
+                    "note": ""
+                  },
+                  {
+                    "title": "VAC Indicator",
+                    "detail": "CHECK",
+                    "objectId": "7cd87e41f30141d79e6c825f7beec3e9"
+                  },
+                  {
+                    "title": "Engine Indicators",
+                    "detail": "CHECK",
+                    "objectId": "50125983659f4e569a8730e917cac6ac"
+                  },
+                  {
+                    "title": "Ammeters and Voltmeters",
+                    "detail": "CHECK",
+                    "objectId": "1369653f68344463b032b1b9a0f2b8d8"
+                  },
+                  {
+                    "title": "Annunciators",
+                    "detail": "VERIFY ALL OFF",
+                    "objectId": "73c2a2cde6284dbb95c11a574a3c4054"
+                  },
+                  {
+                    "title": "Idle",
+                    "detail": "CHECK ",
+                    "objectId": "7a5545e5d2b246f9a0731f912b96cd7f"
+                  },
+                  {
+                    "title": "Throttle Friction",
+                    "detail": "ADJUST",
+                    "objectId": "2702a6e3cf7d49698648df16eb9cd7b5"
+                  },
+                  {
+                    "title": "Mixture",
+                    "detail": "LEAN",
+                    "objectId": "371e8a103aaa4f5caf36a8053a318508"
+                  },
+                  {
+                    "title": "Communication & Navigation",
+                    "type": "comment",
+                    "objectId": "952c7664a0934a13829629c581f397b3"
+                  },
+                  {
+                    "title": "COM/NAV Frequencies",
+                    "detail": "SET",
+                    "objectId": "07aeb9221c9b4e758abc2586db9c53dd"
+                  },
+                  {
+                    "title": "FMS/GPS Flight Plan",
+                    "detail": "AS DESIRED",
+                    "objectId": "47407960fb2447fd8c090a849e5cdcbc",
+                    "note": "Verify GPS2 Available On AUX-GPS Status Page"
+                  },
+                  {
+                    "title": "CDI Softkey",
+                    "detail": "NAV SOURCE",
+                    "objectId": "7eacdc75cd5b4ac9bfa5943683a39924"
+                  },
+                  {
+                    "title": "ALT Select",
+                    "detail": "SET INITIAL ALTITUTE",
+                    "objectId": "ffc8d84f99134bf1b5f4ce2aab52d71b"
+                  },
+                  {
+                    "title": "HDG Bug",
+                    "detail": "RWY HDG",
+                    "objectId": "13970e16517d4ab19ec7cdc6732cd3a3"
+                  },
+                  {
+                    "title": "AP/FD Setup (Optional)",
+                    "type": "comment",
+                    "objectId": "fea0cc931d7f40a0935c291e28fc6d97"
+                  },
+                  {
+                    "title": "AP FLC",
+                    "detail": "SET",
+                    "objectId": "d1317fbd7d99466a83dc7d8fbbe20e4c",
+                    "note": "Climb Out Speed (Vy: 74)"
+                  }
+                ],
+                "objectId": "cf4132ed6baf4f3d924c04d03594a960"
+              },
+              {
+                "title": "Takeoff Briefing",
+                "items": [
+                  {
+                    "title": "Normal/short/crosswind takeoff on runway ______",
+                    "detail": "",
+                    "objectId": "fde19fc7a1314dd8928e56c75aa0fcad",
+                    "note": ""
+                  },
+                  {
+                    "title": "Abort criteria and abort point is _________",
+                    "objectId": "0f0394e77cea4c9ebd6f5b1a5fe67b5a"
+                  },
+                  {
+                    "title": "Engine failure before ______ MSL, push and land straight ahead",
+                    "objectId": "ed9f527b68e24556a343a61571647b8d"
+                  },
+                  {
+                    "title": "Before _____ MSL, push and limited maneuvering",
+                    "objectId": "00a3003e083d4b1b84de267dd001683b"
+                  },
+                  {
+                    "title": "After ____ MSL, push and consider left/right turn",
+                    "detail": "",
+                    "objectId": "e9932277f9df4abd91c919121d2e817c"
+                  },
+                  {
+                    "title": "Departure Procedure",
+                    "detail": "BRIEFED",
+                    "objectId": "ed6d3dd7a4364febb6443d6cfa4c2a8f"
+                  },
+                  {
+                    "title": "Departure Alternate",
+                    "detail": "BRIEFED/SET",
+                    "objectId": "38a995fd90af47f586fdf04e99bc6216"
+                  },
+                  {
+                    "title": "SPEEDS",
+                    "objectId": "6da252d8c2ce4a4a942ccb5d64daa652",
+                    "type": "comment",
+                    "detail": "Best Glide....68\nVr.....55\nVx....62\nVy....74"
+                  }
+                ],
+                "objectId": "c2edfcd29097450c90b521b2367fde54"
+              }
+            ],
+            "objectId": "44686024908640e285fa58720b0b5d62"
+          },
+          {
+            "title": "Takeoff",
+            "items": [
+              {
+                "title": "Before Takeoff",
+                "items": [
+                  {
+                    "title": "Trim",
+                    "detail": "SET FOR TAKEOFF",
+                    "objectId": "61b5ad7683f44055a27cbb7ec7b27e06"
+                  },
+                  {
+                    "title": "Flaps",
+                    "detail": "0\u00b0-10\u00b0",
+                    "objectId": "62d87a68be2e4cb19ead1905eaf11a1d",
+                    "note": "10\u00b0 preferred"
+                  },
+                  {
+                    "title": "CABIN PWR 12V",
+                    "detail": "OFF",
+                    "objectId": "7228bfe43f31443e9fd0318fcab3a139"
+                  },
+                  {
+                    "title": "Pitot Heat",
+                    "detail": "AS REQ'D",
+                    "objectId": "8534b4dd13354b0b844288c9df553f78"
+                  },
+                  {
+                    "title": "Doors/Windows",
+                    "detail": "LATCHED",
+                    "objectId": "15cb42eff2624e4aa38a99a25a2946e6"
+                  },
+                  {
+                    "title": "Cleared for Takeoff",
+                    "objectId": "a6f3cf1c5c304e75bfc62953642082d9",
+                    "type": "comment",
+                    "detail": ""
+                  },
+                  {
+                    "title": "Mixture",
+                    "detail": "RICH",
+                    "objectId": "d8e431dcfdba430fb8d3eea815d6da2b",
+                    "note": "Above 3000ft lean for max RPM"
+                  },
+                  {
+                    "title": "LANDING/STROBE Lights",
+                    "detail": "ON",
+                    "objectId": "783327beb50741cab248d5c700b0b37e"
+                  },
+                  {
+                    "title": "XPDR",
+                    "detail": "ALT+SQWK",
+                    "objectId": "0a5599d94fa144ba8619e195af6a7c36"
+                  },
+                  {
+                    "title": "Time",
+                    "detail": "NOTE",
+                    "objectId": "9855ae3f251940ad8759e34e749c50cd"
+                  },
+                  {
+                    "title": "Runway _____",
+                    "detail": "CONFIRMED",
+                    "objectId": "a541b2b8e0e546e5aadfda365083117b",
+                    "note": "Verify Heading Bug"
+                  },
+                  {
+                    "title": "Speeds",
+                    "objectId": "3fe9e079d27f49a8aeacc71164888cc4",
+                    "type": "comment",
+                    "detail": "Vr.....55\nVx....62\nVy....74"
+                  }
+                ],
+                "objectId": "b9511dcec7594aef8d90a4dfae606c58"
+              },
+              {
+                "title": "Normal Takeoff",
+                "items": [
+                  {
+                    "title": "Full Throttle",
+                    "detail": "2300-2400 RPM",
+                    "objectId": "9f6e6005b3d941558f14e9456d4d3f1b"
+                  },
+                  {
+                    "title": "Fuel Flow",
+                    "detail": "INDICATING",
+                    "objectId": "88c884f145424c5a8fa7aaa2b457c355"
+                  },
+                  {
+                    "title": "Oil Pressure",
+                    "detail": "GREEN",
+                    "objectId": "30f6eb64fd954148aba4fd340ec6586e"
+                  },
+                  {
+                    "title": "Airspeed",
+                    "detail": "ALIVE",
+                    "objectId": "1381c435a09749efa64e82bf0d76e782"
+                  },
+                  {
+                    "title": "Abort Point",
+                    "detail": "VERIFY",
+                    "objectId": "6966bcd312c742c68519651775db25ce"
+                  },
+                  {
+                    "title": "Rotate",
+                    "detail": "55",
+                    "objectId": "055f3bbfe14c406594b26d7f23529e80"
+                  },
+                  {
+                    "title": "Vy",
+                    "detail": "74",
+                    "objectId": "d2da55d3dfdb4645bc5c2a990f6dcb13"
+                  },
+                  {
+                    "title": "Flaps",
+                    "detail": "UP",
+                    "objectId": "a94ea058968d4e52ba6dbb77e58da6be",
+                    "note": "at safe altitude"
+                  }
+                ],
+                "objectId": "bf729f2b1c3d486f8cefcc98b08deb96"
+              }
+            ],
+            "objectId": "45b3fad93240443dac683073a08d5c03"
+          },
+          {
+            "title": "Enroute",
+            "items": [
+              {
+                "title": "Enroute Checklists",
+                "items": [
+                  {
+                    "title": "Enroute Climb",
+                    "type": "comment",
+                    "objectId": "e98d65b0add849d787684f9f459dba52"
+                  },
+                  {
+                    "title": "Flaps",
+                    "detail": "UP",
+                    "objectId": "a6e274adb77b44218ba146c253c5badf"
+                  },
+                  {
+                    "title": "Mixture",
+                    "detail": "RICH",
+                    "objectId": "68baa809041841a29f4179b375baa22f",
+                    "note": "Lean for max RPM above 3000ft"
+                  },
+                  {
+                    "title": "Landing/Taxi Lights",
+                    "detail": "OFF",
+                    "objectId": "15c4138fe84f49ca812ad29b9998f2e5",
+                    "note": ""
+                  },
+                  {
+                    "title": "Engine Gauges",
+                    "detail": "MONITOR",
+                    "objectId": "45085446fd384411aceb63253fc45735"
+                  },
+                  {
+                    "title": "Cruise",
+                    "type": "comment",
+                    "objectId": "3005c8f172cc4e61a1489ef8d771c6d0"
+                  },
+                  {
+                    "title": "Power",
+                    "detail": "2100-2700 RPM",
+                    "objectId": "c7a397ec4a5b4b3fbdc26155f3837b95",
+                    "note": "No more than 75% power recommended"
+                  },
+                  {
+                    "title": "Mixture",
+                    "detail": "LEAN",
+                    "objectId": "415a551872f242cb9b1234f3b91c1528",
+                    "note": ""
+                  },
+                  {
+                    "title": "Fuel Selector Valve",
+                    "detail": "L-R",
+                    "objectId": "1fb54ba2f35641d494b06edbf6b9fbc3",
+                    "note": "As needed for balancing"
+                  },
+                  {
+                    "title": "Engine Gauges",
+                    "detail": "MONITOR",
+                    "objectId": "c15fd323c6d34935b2019786dd5a92e3"
+                  },
+                  {
+                    "title": "Descent",
+                    "type": "comment",
+                    "objectId": "3b22b003783b4f2ca71cd3b24f1dc017"
+                  },
+                  {
+                    "title": "Fuel Selector Valve",
+                    "detail": "BOTH",
+                    "objectId": "9a1eb75d1e8d466c835b392285e95f7e"
+                  },
+                  {
+                    "title": "Power",
+                    "detail": "AS DESIRED",
+                    "objectId": "b164f70e56fc4d4b9701627e45186dea"
+                  },
+                  {
+                    "title": "Mixture",
+                    "detail": "ENRICHEN",
+                    "objectId": "2317d3ac9f7449f0a324f0f7d5a26ff2",
+                    "note": "If necessary to make engine run smoothly"
+                  },
+                  {
+                    "title": "Engine Gauges",
+                    "detail": "MONITOR",
+                    "objectId": "e24b479b60014857a396fe494881a02a"
+                  },
+                  {
+                    "title": "Arrival (10-20nm Out)",
+                    "objectId": "1730398a1e384ad09c95b3301d80d824",
+                    "type": "comment",
+                    "detail": ""
+                  },
+                  {
+                    "title": "Arrival Briefing",
+                    "detail": "COMPLETE",
+                    "objectId": "762b903c3a414b03be94e32b59052580",
+                    "note": "5As - ATIS, Altimeter (x2), Approach Brief, Avionics, Airplane"
+                  },
+                  {
+                    "title": "Ldg/Taxi Lights",
+                    "detail": "ON",
+                    "objectId": "0126b2e3dbe4412185bd52dd01e9d181"
+                  },
+                  {
+                    "title": "CABIN PWR 12V Switch",
+                    "detail": "OFF",
+                    "objectId": "412f9b37cbc84ddfa0e22e7e71c6e437"
+                  },
+                  {
+                    "title": "Seats/Belts",
+                    "detail": "UPRIGHT & SECURE",
+                    "objectId": "4e1b9269f34d4cc8b528bc2a46b3fda8"
+                  }
+                ],
+                "objectId": "a33b321aaa92465a958c4038fe3a0222"
+              }
+            ],
+            "objectId": "1787d294b8a8425ab984dea00164c162"
+          },
+          {
+            "title": "Landing",
+            "items": [
+              {
+                "title": "Pre-Landing",
+                "items": [
+                  {
+                    "title": "FUEL SELECTOR Valve",
+                    "detail": "BOTH",
+                    "objectId": "33accc9c02df46fd952713d3f872fed4"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "RICH",
+                    "objectId": "ba165875b79e4c67b3dbb35979daf82b"
+                  },
+                  {
+                    "title": "Ldg/Taxi Lights ",
+                    "detail": "ON",
+                    "objectId": "2b721abb96bc4d4aa5e4a98adb3d1453"
+                  },
+                  {
+                    "title": "CABIN PWR 12V Switch",
+                    "detail": "OFF",
+                    "objectId": "4d7ff05e8a124ef8822204575d4b8a24"
+                  },
+                  {
+                    "title": "Autopilot",
+                    "detail": "OFF",
+                    "objectId": "ca07958ef5a54dc5862aee01c8739298"
+                  },
+                  {
+                    "title": "Seats & Belts",
+                    "detail": "UPRIGHT & SECURE",
+                    "objectId": "c94ef13f881b4a43aba42a1d52b7c6e8"
+                  }
+                ],
+                "objectId": "12c1c9b7c8e948fd94366b3b38c1c8f0"
+              },
+              {
+                "title": "Normal Landing",
+                "items": [
+                  {
+                    "title": "Airspeed (Flaps UP)",
+                    "detail": "65-75 KIAS",
+                    "objectId": "aa2e784e04ad42f1a84a0bb0a43fb227"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "AS DESIRED",
+                    "objectId": "83ee97c37c2345e58fa46084ddf2c05e",
+                    "note": "UP - 10\u00b0 below 110 KIAS\n10\u00b0 - FULL below 85 KIAS"
+                  },
+                  {
+                    "title": "Airspeed (Flaps FULL)",
+                    "detail": "60-70 KIAS",
+                    "objectId": "cdf67f070577490f81302cdc991872d8"
+                  },
+                  {
+                    "title": "Elevator Trim Control",
+                    "detail": "ADJUST",
+                    "objectId": "299443c253b34190920656e7c52d4523"
+                  },
+                  {
+                    "title": "Touchdown",
+                    "detail": "MAIN WHEELS FIRST",
+                    "objectId": "a914b01dfc1947abb127d88c4a8cbbae"
+                  },
+                  {
+                    "title": "Landing Roll",
+                    "detail": "LOWER NOSEWHEEL GENTLY",
+                    "objectId": "e6dcea24a5214fe3982e76b100260e88"
+                  },
+                  {
+                    "title": "Braking",
+                    "detail": "MINIMUM REQUIRED",
+                    "objectId": "fbe8d85da59546789e808dd2efcb4f7e"
+                  }
+                ],
+                "objectId": "1b492293376747b497b545970147c423"
+              },
+              {
+                "title": "After Landing",
+                "items": [
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "UP",
+                    "objectId": "1e9b37fc648845b2bbfcc41355aa8044"
+                  },
+                  {
+                    "title": "LANDING/STROBE Lights",
+                    "detail": "OFF",
+                    "objectId": "0388bd8733544a60974804f2faa71ba2"
+                  },
+                  {
+                    "title": "TAXI Light",
+                    "detail": "ON",
+                    "objectId": "94bc69e5acc24cb79ee948473f3f6764",
+                    "note": "Taxi light ON for all ground movement"
+                  },
+                  {
+                    "title": "Mixture",
+                    "detail": "LEAN FOR TAXI",
+                    "objectId": "0e6587da57b64bdba54534e183f418f0"
+                  },
+                  {
+                    "title": "Pitot Heat",
+                    "detail": "OFF",
+                    "objectId": "87f7331155c742a383cbc29aff9c2073"
+                  },
+                  {
+                    "title": "Trim",
+                    "detail": "SET FOR TAKEOFF",
+                    "objectId": "31dabea1089b4b01a8179b7429543d46"
+                  }
+                ],
+                "objectId": "fe605c8f58254427b800b06e16ad8b52"
+              }
+            ],
+            "objectId": "5e21aad18f744e4e811b8f0738af4845"
+          },
+          {
+            "title": "Postflight",
+            "items": [
+              {
+                "title": "Engine Shutdown",
+                "items": [
+                  {
+                    "title": "Throttle Control",
+                    "detail": "IDLE",
+                    "objectId": "aa46beae1e7743948381eb099e0c8354"
+                  },
+                  {
+                    "title": "Electrical Equipment",
+                    "detail": "OFF",
+                    "objectId": "641b5478a28147c4aca56e17a8e6e4cc"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "OFF",
+                    "objectId": "22f2e01412d04e10b2f84da9426f5858",
+                    "note": "BUS 1 and BUS 2"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "IDLE CUTOFF",
+                    "objectId": "98c9820c330a45a495cddf7629d30e3c"
+                  },
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "OFF",
+                    "objectId": "ef7ba95a00cc4b35ace5f4a4bb5f3620"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "e3b5c909669e4086b1fd566cb983138c",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "Tach Time",
+                    "detail": "RECORD TIME",
+                    "objectId": "b379a7ecd08f45f49d4017886e9d149a"
+                  },
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "OFF",
+                    "objectId": "6656e927c8954787b33209fe4e47213f"
+                  },
+                  {
+                    "title": "FUEL SELECTOR Valve",
+                    "detail": "LEFT OR RIGHT",
+                    "objectId": "fcd29dc8e4ac4e7f8baebf95a47b0adb",
+                    "note": "to prevent crossfeeding between tanks"
+                  },
+                  {
+                    "title": "All Lights ex Beacon",
+                    "detail": "OFF",
+                    "objectId": "9a02e3afea98491e8e45a0eccd845350"
+                  },
+                  {
+                    "title": "Cabin Lights",
+                    "detail": "OFF",
+                    "objectId": "6acf5ec9b7094bdfa95c7352b228457f"
+                  },
+                  {
+                    "title": "Cabin Air Vent",
+                    "detail": "CLOSED",
+                    "objectId": "1f551cb67c1c4a1da298e545a44e4e41"
+                  }
+                ],
+                "objectId": "a2dd94d227dd4620a17eaa5b3f9ac59f"
+              },
+              {
+                "title": "Securing Airplane",
+                "items": [
+                  {
+                    "title": "Control Lock",
+                    "detail": "INSTALL",
+                    "objectId": "15f9e4cac2ab45cc8196abc9cead703f"
+                  },
+                  {
+                    "title": "Tiedowns or Chocks",
+                    "detail": "INSTALL",
+                    "objectId": "834f521876af470c90a73b8eef538d5b"
+                  },
+                  {
+                    "title": "Parking Brake",
+                    "detail": "RELEASE",
+                    "objectId": "840e914d6fe54897853fd1015287b47f"
+                  },
+                  {
+                    "title": "Pitot Tube Cover/Cowl Plugs",
+                    "detail": "INSTALL",
+                    "objectId": "50c574aa3ed940bfba9c6ebfccbf0840"
+                  },
+                  {
+                    "title": "Clean Aircraft Int/Ext Windshield",
+                    "detail": "PLEASE",
+                    "objectId": "0ae963e66bc045e5a1a65b5a1f9e20dd"
+                  },
+                  {
+                    "title": "Towbar",
+                    "detail": "SECURED",
+                    "objectId": "a0996befc6af46aabe5d17945c6a8133"
+                  },
+                  {
+                    "title": "Cabin & Baggage Door",
+                    "detail": "LOCKED",
+                    "objectId": "af31b3acee3f4032921248474dcc7b68"
+                  },
+                  {
+                    "title": "Aircraft Cover",
+                    "detail": "INSTALLED",
+                    "objectId": "e8b05c771e424ea086ce82d18d81bc0d"
+                  }
+                ],
+                "objectId": "aeb8638b69a84153aaf9da78118ce1ff"
+              }
+            ],
+            "objectId": "f16ae5860c034c90a4a5df0597583b26"
+          }
+        ],
+        "objectId": "511771b8aecd4807908ea310f562f0b3"
+      },
+      {
+        "groupType": "abnormal",
+        "items": [
+          {
+            "title": "Preflight",
+            "items": [
+              {
+                "title": "Starting Engine (With External Power)",
+                "items": [
+                  {
+                    "title": "Throttle Control",
+                    "detail": "OPEN 1/4 INCH",
+                    "objectId": "3c0b1d09ddfc4a87a2aeb9e521b6b064"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "IDLE CUTOFF",
+                    "objectId": "8b965e2d8226438094ed1c3a8f9e03ff"
+                  },
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "TEST",
+                    "objectId": "2d47fc62d45042eb90b220e946008700",
+                    "note": "a. TEST - (hold for 10 seconds, verify green TEST lamp does not go off)\nb. ARM - (verify that PFD comes on)"
+                  },
+                  {
+                    "title": "Engine Indication System",
+                    "detail": "CHECK PARAMETERS",
+                    "objectId": "980bd2a48d0a4cd2aee25c77b6a39745",
+                    "note": "verify no red X's through ENGINE page indicators"
+                  },
+                  {
+                    "title": "BUS E Volts",
+                    "detail": "CHECK",
+                    "objectId": "fe9d6cd6bb4e429fb01c79a8a91113ba",
+                    "note": "verify 24 VOLTS minimum shown"
+                  },
+                  {
+                    "title": "M BUS Volts",
+                    "detail": "CHECK",
+                    "objectId": "a147971bb69446129f804548eb8d783f",
+                    "note": "verify 1.5 VOLTS or less shown"
+                  },
+                  {
+                    "title": "BATT S Amps",
+                    "detail": "CHECK",
+                    "objectId": "4fbe2750388d41f88bdaabb7fb06619d",
+                    "note": "verify discharge shown (negative)"
+                  },
+                  {
+                    "title": "STBY BATT Annunciator",
+                    "detail": "CHECK",
+                    "objectId": "51af0411814d410ca05246b6e80abfa1"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "OFF",
+                    "objectId": "7e91de5129b9459887413b9f64888e6a",
+                    "note": "BUS 1 and BUS 2"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "13d129869a3540248160dee2b21bfa89",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "Propeller Area",
+                    "detail": "CLEAR",
+                    "objectId": "4dc65594bef24f9cbb7850c1d7b63adb"
+                  },
+                  {
+                    "title": "External Power",
+                    "detail": "CONNECT",
+                    "objectId": "48de3e132a7041388fb8ade3d14cdfb4",
+                    "note": "to ground power receptacle"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "ON",
+                    "objectId": "463ef0784c844519b02b5dbc8322a379",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "BEACON Light Switch",
+                    "detail": "ON",
+                    "objectId": "95175340b6534403bac7b6367d18f756"
+                  },
+                  {
+                    "title": "M BUS VOLTS",
+                    "detail": "CHECK",
+                    "objectId": "47cdb018854d4d8f90cdbf1b5060c486",
+                    "note": "verify that approximately 28 VOLTS is shown"
+                  },
+                  {
+                    "title": "Priming Procedure (omit if engine is warm)",
+                    "objectId": "d38a8101ee7e4c96ab153a6622ef2de5",
+                    "type": "comment",
+                    "detail": "FUEL PUMP Switch - ON\n\nMixture Control - FULL RICH\n(until stable fuel flow is indicated - approximately 3 to 5 seconds)\n\nMixture - IDLE CUTOFF\n\nFUEL PUMP Switch - OFF"
+                  },
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "START",
+                    "objectId": "86bd0fd3dfc84e8a8eb67eb889900125",
+                    "note": "release when engine starts"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "ADVANCE SMOOTHLY TO RICH",
+                    "objectId": "515e85a4a6ea4e73bc3ec1effcecf9d5",
+                    "note": "when engine starts"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "c9792bf7ae3d41db9092374e356c88e9",
+                    "type": "comment",
+                    "detail": "If the engine is primed too much (flooded), place the mixture control in the IDLE CUTOFF position, open the throttle control 1/2 to full, and engage the starter motor (START). When the engine starts, advance the mixture control to the FULL RICH position and retard the throttle control promptly."
+                  },
+                  {
+                    "title": "Oil Pressure",
+                    "detail": "CHECK",
+                    "objectId": "077a17140c634d20b1791e4039f0bfa9",
+                    "note": "verify oil pressure increases into the GREEN BAND range in 30 to 60 seconds"
+                  },
+                  {
+                    "title": "Power",
+                    "detail": "REDUCE TO IDLE",
+                    "objectId": "bf7837a3d82b4cb48674b8e4872577c5"
+                  },
+                  {
+                    "title": "External Power",
+                    "detail": "DISCONNECT FROM GROUND POWER",
+                    "objectId": "f37a85d63a17447183e1c0b2449c6005",
+                    "note": "latch external power receptacle door"
+                  },
+                  {
+                    "title": "Power",
+                    "detail": "INCREASE",
+                    "objectId": "a1729e046aee40fd9d2bd69079b58878",
+                    "note": "to approximately 1500 RPM for several minutes to charge battery"
+                  },
+                  {
+                    "title": "AMPS",
+                    "detail": "CHECK",
+                    "objectId": "1b5a8ad65c5c4666ba3c301047079344",
+                    "note": "(M BATT and BATT S) verify charge shown (positive)"
+                  },
+                  {
+                    "title": "LOW VOLTS Annunciator",
+                    "detail": "CHECK",
+                    "objectId": "5bc3081a58be4de58ed42eedda57e402",
+                    "note": "verify annunciator is not shown"
+                  },
+                  {
+                    "title": "Internal Power Check",
+                    "type": "comment",
+                    "objectId": "b51ba74856004bafaf75ff39503d3e8b"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "09695081c3934ed382bbf0668a21814d",
+                    "note": "ALT Only"
+                  },
+                  {
+                    "title": "Taxi and Landing Lights",
+                    "detail": "SET",
+                    "objectId": "b4a334aed47b424da779c7d0fb341dc1"
+                  },
+                  {
+                    "title": "If Equipped w/ HID Lights:",
+                    "type": "comment",
+                    "objectId": "4799844c464942e3ba946dc1b733aadc"
+                  },
+                  {
+                    "title": "TAXI and LAND Light Switches",
+                    "detail": "ON",
+                    "objectId": "70a6f1b11d9c42668522f2c46da06522"
+                  },
+                  {
+                    "title": "If Equipped w/ LED Lights",
+                    "type": "comment",
+                    "objectId": "ccce7a69252947308e17cb3df202e67d"
+                  },
+                  {
+                    "title": "LAND Switch",
+                    "detail": "ON",
+                    "objectId": "e669951f6cac4859853f3f6709051d90"
+                  },
+                  {
+                    "title": "Throttle Control",
+                    "detail": "REDUCE TO IDLE",
+                    "objectId": "38108e0da8bb48f6afefc2a6dd32022e"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "ON",
+                    "objectId": "dd2d93ed90614407a05864d0538e3fc4",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "Throttle Control",
+                    "detail": "INCREASE",
+                    "objectId": "08f258e9337f419c9ed946a6c986739e",
+                    "note": "to approximately 1500 RPM"
+                  },
+                  {
+                    "title": "M BATT Ammeter",
+                    "detail": "CHECK",
+                    "objectId": "558450d98f5545b88e2bab2a930280a2",
+                    "note": "verify battery charging, amps positive"
+                  },
+                  {
+                    "title": "LOW VOLTS Annunciator",
+                    "detail": "CHECK",
+                    "objectId": "45be25b9229e4ac8a9ad2714e0757aea",
+                    "note": "verify annunciator is not shown"
+                  },
+                  {
+                    "title": "WARNING",
+                    "objectId": "24ae0eace74448519f209dd9c45d735c",
+                    "type": "comment",
+                    "detail": "IF M BATT AMMETER DOES NOT SHOW POSITIVE CHARGE (+ AMPS), or LOW VOLTS ANNUNCIATOR DOES NOT GO OFF, REMOVE THE BATTERY FROM THE AIRPLANE and SERVICE or REPLACE THE BATTERY BEFORE FLIGHT."
+                  },
+                  {
+                    "title": "NAV Light Switch",
+                    "detail": "ON",
+                    "objectId": "59034b0633294d2987cb10b3444c24fd",
+                    "note": "as required"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "ON",
+                    "objectId": "d2c26aa9235440b39c91f01b978dd6ef",
+                    "note": "BUS 1 and BUS 2"
+                  }
+                ],
+                "objectId": "fba0761835644b549e5c813976973722"
+              }
+            ],
+            "objectId": "1eb6b437109543c9a1eb183bfb63e54e"
+          },
+          {
+            "title": "Takeoff",
+            "items": [
+              {
+                "title": "Short Field Takeoff",
+                "items": [
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "10\u00b0 ",
+                    "objectId": "6a1f952037bf40e09ac7538c63e55fc5"
+                  },
+                  {
+                    "title": "Brakes",
+                    "detail": "APPLY",
+                    "objectId": "a60c4522b3b844d2aab7c97246fb8ff2"
+                  },
+                  {
+                    "title": "Throttle Control",
+                    "detail": "FULL OPEN",
+                    "objectId": "47dfeaf3ec794886b2520b2ddbcc6670"
+                  },
+                  {
+                    "title": "Brakes",
+                    "detail": "RELEASE",
+                    "objectId": "90090df1c1494863be60cb06ef3bab95"
+                  },
+                  {
+                    "title": "Elevator Control",
+                    "detail": "SLIGHTLY TAIL LOW",
+                    "objectId": "25c345e2adc94a39a924294b1e79203a"
+                  },
+                  {
+                    "title": "Climb Out",
+                    "detail": "56 KIAS",
+                    "objectId": "f57da585ed014b3eb0883dd8df708964",
+                    "note": "until all obstacles are cleared"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "RETRACT SLOWLY",
+                    "objectId": "38d15a8901584a94943809fb2f6f2f10",
+                    "note": "when airspeed is more than 60 KIAS"
+                  }
+                ],
+                "objectId": "ef67c4343e7f4ef4b1419798e7c90ef7"
+              }
+            ],
+            "objectId": "cfa3e95155e44eeca0a77a1c3620c157"
+          },
+          {
+            "title": "Landing",
+            "items": [
+              {
+                "title": "Short Field Landing",
+                "items": [
+                  {
+                    "title": "Airspeed (Flaps UP)",
+                    "detail": "65-75 KIAS",
+                    "objectId": "beee22b4fa5b4f3e9bb7229b07792c8a"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "FULL",
+                    "objectId": "af0283a30f454c04b0ce19b6bc914df9"
+                  },
+                  {
+                    "title": "Airspeed",
+                    "detail": "61 KIAS (UNTIL FLARE)",
+                    "objectId": "d572c5ef9c2c48c8acae1dc29faeb5a6",
+                    "note": "as obstacle is cleared"
+                  },
+                  {
+                    "title": "Elevator Trim Control",
+                    "detail": "ADJUST",
+                    "objectId": "cdfdd0ea1dce4d9fa5dd43096bef4c45"
+                  },
+                  {
+                    "title": "Power",
+                    "detail": "REDUCE TO IDLE",
+                    "objectId": "dfa3284bc33e435fb532b9553392169d",
+                    "note": "After obstacle is cleared"
+                  },
+                  {
+                    "title": "Touchdown",
+                    "detail": "MAIN WHEELS FIRST",
+                    "objectId": "9663c7db4a7a461a8699d8e6fd0545cd"
+                  },
+                  {
+                    "title": "Brakes",
+                    "detail": "APPLY HEAVILY",
+                    "objectId": "ccad2903511148e38e31a77c13161935"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "UP",
+                    "objectId": "bd108e4ea8224652b962ba3cffd304e6"
+                  }
+                ],
+                "objectId": "b58b7e59cad6493cb02f1dc1e2699fb4"
+              },
+              {
+                "title": "Go Around",
+                "items": [
+                  {
+                    "title": "Throttle Control",
+                    "detail": "FULL",
+                    "objectId": "394b6933eba5469294f833b0732473ac"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "RETRACT TO 20\u00ba",
+                    "objectId": "27b8f8b7cb2a461590454bd8c156b267"
+                  },
+                  {
+                    "title": "Climb Speed",
+                    "detail": "60 KIAS",
+                    "objectId": "93fd087279534b678df300bdd0080eca"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "10\u00b0",
+                    "objectId": "b8b6ebbb625048678b19977373e0ba3f",
+                    "note": "as obstacle is cleared"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "UP",
+                    "objectId": "bcc13db46a7040f4823b76ee871d4438",
+                    "note": "after reaching a safe altitude and 65 KIAS"
+                  }
+                ],
+                "objectId": "d36e0f944f444cb0b1377eca6be41366"
+              }
+            ],
+            "objectId": "8b381f10c81742d6838f0a1da67e969d"
+          }
+        ],
+        "objectId": "f46bf06cf74548f1855926e258730ac8"
+      },
+      {
+        "groupType": "emergency",
+        "items": [
+          {
+            "title": "Engine Failures",
+            "items": [
+              {
+                "title": "Engine Failure During Takeoff Roll",
+                "items": [
+                  {
+                    "title": "Throttle Control",
+                    "detail": "IDLE",
+                    "objectId": "c5bd1dd53c7d4ac692823713bc03f700"
+                  },
+                  {
+                    "title": "Brakes",
+                    "detail": "APPLY",
+                    "objectId": "84c6f334f56346138a7ed2e60b1d96c7"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "RETRACT",
+                    "objectId": "93ded61811eb4245ac906c2e1b8c76b0"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "IDLE CUTOFF",
+                    "objectId": "4ccccc4003f240d0b5e5eb340baf1b9f"
+                  },
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "OFF",
+                    "objectId": "31e7f5b29fd5426f91e524e1c33fdf72"
+                  },
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "OFF",
+                    "objectId": "f0b0bb3b665747bb82fcc98467d68a3c"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "11f938ab8d46487c9e509cef3c87f084",
+                    "note": "ALT and BAT"
+                  }
+                ],
+                "objectId": "bbe814781109499db0f3137c125e5a26"
+              },
+              {
+                "title": "Engine Failure Immediately After Takeoff",
+                "items": [
+                  {
+                    "title": "Airspeed",
+                    "detail": "70 KIAS (FLAPS UP)",
+                    "objectId": "027d7d3efacb4769af11ac8208944048",
+                    "note": "65 KIAS - Flaps 10\u00b0 - FULL"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "IDLE CUTOFF",
+                    "objectId": "b0a3b9f0f1ba47fd8eff0bb9dbbe2bee"
+                  },
+                  {
+                    "title": "FUEL SHUTOFF Valve",
+                    "detail": "OFF",
+                    "objectId": "f9b7e444e8254952be2998ad211fa69e"
+                  },
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "OFF",
+                    "objectId": "a54e304b7dc444e193d307203881f96d"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "AS REQUIRED",
+                    "objectId": "2d085437a9c2418b8d5258396e02dc80",
+                    "note": "FULL recommended"
+                  },
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "OFF",
+                    "objectId": "314fc3cc83ca48fb9d424fe857af0628"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "b27c111b0a4545d7a264fbd5227a48b9",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "Cabin Door",
+                    "detail": "UNLATCH",
+                    "objectId": "61065f65fa0344b789ffa54e2fee309b"
+                  },
+                  {
+                    "title": "Land",
+                    "detail": "STRAIGHT AHEAD",
+                    "objectId": "c91ee0e6877f425cb284b33cd7aad195"
+                  }
+                ],
+                "objectId": "03c377c089374d84ab7772e08b08e9b2"
+              },
+              {
+                "title": "Engine Failure During Flight",
+                "items": [
+                  {
+                    "title": "Airspeed",
+                    "detail": "68 KIAS",
+                    "objectId": "236e3376d0464f3da2b1fcd6e01e9175",
+                    "note": "best glide speed"
+                  },
+                  {
+                    "title": "FUEL SHUTOFF Valve",
+                    "detail": "ON",
+                    "objectId": "79cce865d6444d4ca3c5c25b5bd822cb"
+                  },
+                  {
+                    "title": "FUEL SELECTOR Valve",
+                    "detail": "BOTH",
+                    "objectId": "efc347bddbec43a5bd561f90247177d6"
+                  },
+                  {
+                    "title": "FUEL PUMP Switch",
+                    "detail": "ON",
+                    "objectId": "c46c30e44c4b478d90d4afb581cef252"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "RICH",
+                    "objectId": "f27f1edc33c04599b71b424d021aa7b7",
+                    "note": "if restart has not occurred"
+                  },
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "BOTH",
+                    "objectId": "1ee05838fc514978962abe94f7607419",
+                    "note": "or START if propeller is stopped"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "5d0f52e47d5a4545b62c8b3cc56429e3",
+                    "type": "comment",
+                    "detail": "If the propeller is windmilling, engine will restart automatically within a few seconds. if propeller has stopped (possible at low speeds), turn MAGNETOS switch to START, advance throttle slowly from idle and lean the mixture from full rich as required to obtain smooth operation."
+                  },
+                  {
+                    "title": "FUEL PUMP Switch",
+                    "detail": "OFF",
+                    "objectId": "5874ee00ea934011b241ecd6747bc553"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "6142062bd4064182a2729254933668e7",
+                    "type": "comment",
+                    "detail": "If the indicated fuel flow (FFLOW GPH) immediately drops to zero, a sign of failure of the engine-driven fuel pump, return the FUEL PUMP switch to the ON position."
+                  }
+                ],
+                "objectId": "18f5981dc0a54c018a92b6e1c00e1bd1"
+              }
+            ],
+            "objectId": "47c886bf7678415db2adad10a96f4a67"
+          },
+          {
+            "title": "Forced Landings",
+            "items": [
+              {
+                "title": "Emergency Landing Without Engine Power",
+                "items": [
+                  {
+                    "title": "Pilot and Passenger Seat Backs",
+                    "detail": "MOST UPRIGHT POSITION",
+                    "objectId": "3f4ef6663cf4413094b9e57c2bd492c3"
+                  },
+                  {
+                    "title": "Seats and Seat Belts",
+                    "detail": "SECURE",
+                    "objectId": "a867a96de3c545d8be33ea54675cf748"
+                  },
+                  {
+                    "title": "Airspeed",
+                    "detail": "70 KIAS (FLAPS UP)",
+                    "objectId": "1d015f20d3f149f08b8e250eaccca06d",
+                    "note": "65 KIAS - Flaps 10\u00b0 - FULL"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "IDLE CUTOFF",
+                    "objectId": "fbee7026499144d490e209e6ab0a10c5"
+                  },
+                  {
+                    "title": "FUEL SHUTOFF Valve",
+                    "detail": "OFF",
+                    "objectId": "4406e66abab94609872dde73c30c25aa"
+                  },
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "OFF",
+                    "objectId": "d55f48d048364eed899d3b5b0b14fbf2"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "AS REQUIRED",
+                    "objectId": "04771aa931304152a04f9ade087e7316",
+                    "note": "FULL recommended"
+                  },
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "OFF",
+                    "objectId": "4e7d522b42574b298cb6f66715f14f70"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "objectId": "fad40f908cb84460b68482c10872fea9"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "ALT and BAT - when landing is assured",
+                    "objectId": "e2bc4d35fe5044379989889230240dba"
+                  },
+                  {
+                    "title": "Doors",
+                    "detail": "UNLATCH PRIOR TO TOUCHDOWN",
+                    "objectId": "932f2cf38e87406a955083f86ad624b2"
+                  },
+                  {
+                    "title": "Touchdown",
+                    "detail": "SLIGHTLY TAIL LOW",
+                    "objectId": "6779fa1f69464e9e805f0937f81528f1"
+                  },
+                  {
+                    "title": "Brakes",
+                    "detail": "APPLY HEAVILY",
+                    "objectId": "8f788f7f34984f7bb81a327042bda918"
+                  }
+                ],
+                "objectId": "068f62059695424c88e5e795bb626fff"
+              },
+              {
+                "title": "Precautionary Landing With Engine Power",
+                "items": [
+                  {
+                    "title": "Pilot and Passenger Seat Backs",
+                    "detail": "MOST UPRIGHT POSITION",
+                    "objectId": "3c7bfb07906d446c9d9eadbfc651b9ac"
+                  },
+                  {
+                    "title": "Seats and Seat Belts",
+                    "detail": "SECURE",
+                    "objectId": "392ad1d02b014c26bf5eb18c15706a24"
+                  },
+                  {
+                    "title": "Airspeed",
+                    "detail": "65 KIAS",
+                    "objectId": "e5734b499d54471b99163e2ec8348e07"
+                  },
+                  {
+                    "title": "WingFlaps",
+                    "detail": "20\u00ba",
+                    "objectId": "56352e9a4dca41caa95f5b97216ab5ea"
+                  },
+                  {
+                    "title": "Selected Field",
+                    "detail": "FLY OVER",
+                    "objectId": "ae0f3bc4563f46e8a5c458dd59e41506",
+                    "note": "noting terrain and obstructions"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "FULL",
+                    "objectId": "d55981357d8146eeaa576d7931640476",
+                    "note": "on final approach"
+                  },
+                  {
+                    "title": "Airspeed",
+                    "detail": "65 KIAS",
+                    "objectId": "bebf2d0a91704ec1aef054bde919fcae"
+                  },
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "OFF",
+                    "objectId": "c10986ebed8242e3afbddd1a62478a47"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "objectId": "001b43185bfe4f37b216b4812d4e1a94"
+                  },
+                  {
+                    "title": "Doors",
+                    "detail": "UNLATCH PRIOR TO TOUCHDOWN",
+                    "objectId": "560c5ade0a1d410fb533fc02ba6b83c5"
+                  },
+                  {
+                    "title": "Touchdown",
+                    "detail": "SLIGHTLY TAIL LOW",
+                    "objectId": "6f0b4bd1d25445f390b33e4a63ae165a"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "IDLE CUTOFF",
+                    "objectId": "f846d36b584044f9977ba4da1ab704b7"
+                  },
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "OFF",
+                    "objectId": "220d3f23f13f4703a7786dae5406e8ad"
+                  },
+                  {
+                    "title": "Brakes",
+                    "detail": "APPLY HEAVILY",
+                    "objectId": "4a7ffb609d4d411280620ac9035bbdde"
+                  }
+                ],
+                "objectId": "d70d0dbdc8974f92a25b073c88a6a296"
+              },
+              {
+                "title": "Ditching",
+                "items": [
+                  {
+                    "title": "Radio",
+                    "detail": "TRANSMIT MAYDAY",
+                    "objectId": "8d3a12f0843d4ef0b54d265e590b7c58",
+                    "note": "on 121.5 MHz, (give location, intentions and SQUAWK 7700)"
+                  },
+                  {
+                    "title": "Heavy Objects",
+                    "detail": "SECURE OR JETTISON",
+                    "objectId": "404a918a9ae2451e9cce31977c8416fd"
+                  },
+                  {
+                    "title": "Pilot and Passenger Seat Backs",
+                    "detail": "MOST UPRIGHT POSITION",
+                    "objectId": "98625a9c88ef45d0aede325296a1ce55"
+                  },
+                  {
+                    "title": "Seats and Seat Belts",
+                    "detail": "SECURE",
+                    "objectId": "a821ae2a40d0427db115e37acd0c43f2"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "20\u00b0",
+                    "objectId": "590ffc9e1d6e4463b1f85767d7d60b08"
+                  },
+                  {
+                    "title": "Power",
+                    "detail": "ESTABLISH 300 FT/MIN DESCENT AT 55 KIAS",
+                    "objectId": "a0f1cc19fc03456186fc746b978bd83d"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "1b1e9495cb7c473781960f26dac217cd",
+                    "type": "comment",
+                    "detail": "If no power is available, approach at 70 KIAS with Flaps UP or at 65 KIAS with Flaps 10\u00b0."
+                  },
+                  {
+                    "title": "Approach",
+                    "detail": "PLAN",
+                    "objectId": "e714787757d24ffdbd8847444c984310"
+                  },
+                  {
+                    "title": "Approach",
+                    "objectId": "3c84be26b89e4cd195db89a0f31813be",
+                    "type": "comment",
+                    "detail": "High Winds, Heavy Seas - INTO THE WIND Light Winds, Heavy Swells - PARALLEL SWELLS"
+                  },
+                  {
+                    "title": "Cabin Doors",
+                    "detail": "UNLATCH",
+                    "objectId": "10e9b2d1f32b40feb5daa8785957c338"
+                  },
+                  {
+                    "title": "Touchdown",
+                    "detail": "LEVEL ATTITUDE AT ESTABLISHED RATE OF DESCENT",
+                    "objectId": "ac73f753c65c4ab786871b826bf52b9e"
+                  },
+                  {
+                    "title": "Face",
+                    "detail": "CUSHION AT TOUCHDOWN",
+                    "objectId": "1f86fefb148a46be822ad91521ab7698"
+                  },
+                  {
+                    "title": "ELT",
+                    "detail": "ACTIVATE",
+                    "objectId": "684f441cd1f340a4be85007993c9eb0d"
+                  },
+                  {
+                    "title": "Airplane",
+                    "detail": "EVACUATE THROUGH CABIN DOORS",
+                    "objectId": "43d8e9be8f5342ceb9fa8831ecb79f4a"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "421ecdef06e54fa583af5b9dd3b776f4",
+                    "type": "comment",
+                    "detail": "If necessary, open window and flood cabin to equalize pressure so doors can be opened."
+                  },
+                  {
+                    "title": "Life Vests and Raft",
+                    "detail": "INFLATE WHEN CLEAR OF AIRPLANE",
+                    "objectId": "95797b6a09254c64adccfb45a9add8e1"
+                  }
+                ],
+                "objectId": "7093b377507847e786fe628279f9882b"
+              }
+            ],
+            "objectId": "e52d0f74288545059f8861bb8d59a0d4"
+          },
+          {
+            "title": "Fires",
+            "items": [
+              {
+                "title": "Fire During Start On Ground",
+                "items": [
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "START",
+                    "objectId": "07f4ddf3288648fa844dcbb0eb15a2d0",
+                    "note": "(continue cranking to start the engine)"
+                  },
+                  {
+                    "title": "IF ENGINE STARTS",
+                    "type": "comment",
+                    "objectId": "6def808aeba9445aaf04bac4f9b5d013"
+                  },
+                  {
+                    "title": "Power",
+                    "detail": "1800 RPM",
+                    "objectId": "7559c0f3209e4013a8c74dcbb5666bb7",
+                    "note": "for a few minutes"
+                  },
+                  {
+                    "title": "Engine",
+                    "detail": "SHUTDOWN",
+                    "objectId": "0e9bb4fae3b64491ab5a936ca4140da3",
+                    "note": "inspect for damage"
+                  },
+                  {
+                    "title": "IF ENGINE FAILS TO START",
+                    "type": "comment",
+                    "objectId": "6f0038033bb44cbeb41f40fbe70580b1"
+                  },
+                  {
+                    "title": "Throttle Control",
+                    "detail": "FULL",
+                    "objectId": "34851d9df4734fb0b861cb64a2b03a6e"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "IDLE CUTOFF",
+                    "objectId": "fc23f7c0401142f2b2fb77609727d960"
+                  },
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "START",
+                    "objectId": "0162d0c3ce204e6b8a23a29bcbe1893c",
+                    "note": "continue cranking"
+                  },
+                  {
+                    "title": "FUEL SHUTOFF Valve",
+                    "detail": "OFF",
+                    "objectId": "846a070a383f4fe18242c8afccde22a4"
+                  },
+                  {
+                    "title": "FUEL PUMP Switch",
+                    "detail": "OFF",
+                    "objectId": "4fd3d07bc0ed47e096347d30fccaea9e"
+                  },
+                  {
+                    "title": "MAGNETOS Switch",
+                    "detail": "OFF",
+                    "objectId": "e5bd2509c71e4bfab44fa21d08cac948"
+                  },
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "OFF",
+                    "objectId": "f9e42899e4644affbc65e145220e492b"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "8cceb6f65c6d4c53b4e69ccc748d1fc9",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "Engine",
+                    "detail": "SECURE",
+                    "objectId": "c24a6f33ba2a4d7789111950c7682eb5"
+                  },
+                  {
+                    "title": "Parking Brake",
+                    "detail": "RELEASE",
+                    "objectId": "68d6b238d8de444d9d0af901191ee1e5"
+                  },
+                  {
+                    "title": "Fire Extinguisher",
+                    "detail": "OBTAIN",
+                    "objectId": "f18f59196f8d4dd2af389f0f1886de9c"
+                  },
+                  {
+                    "title": "Airplane",
+                    "detail": "EVACUATE",
+                    "objectId": "cc5a3bd431b943dab82ec2d540355ab7"
+                  },
+                  {
+                    "title": "Fire",
+                    "detail": "EXTINGUISH",
+                    "objectId": "2c5d23b7e1cb4885b73eccd82ef0bb6b"
+                  },
+                  {
+                    "title": "Fire Damage",
+                    "detail": "INSPECT",
+                    "objectId": "898cf41b6b194aaea9e6cb6d71d4fd63",
+                    "note": "repair or replace damaged components and/or wiring before conducting another flight"
+                  }
+                ],
+                "objectId": "77222ea7acd044498ec7716d42f6d205"
+              },
+              {
+                "title": "Engine Fire In Flight",
+                "items": [
+                  {
+                    "title": "Mixture Control",
+                    "detail": "IDLE CUTOFF",
+                    "objectId": "304da4c9de804316bc6942c2ac765dd5"
+                  },
+                  {
+                    "title": "FUEL SHUTOFF Valve",
+                    "detail": "OFF",
+                    "objectId": "43426c0be180437cbb2f0788f0a91bd2"
+                  },
+                  {
+                    "title": "FUEL PUMP Switch",
+                    "detail": "OFF",
+                    "objectId": "34acc00b8058461e8f4c21cdebccc910"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "3ee3bdea8a7641989747f480f3d9e46f",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "Cabin Vents",
+                    "detail": "OPEN",
+                    "objectId": "f798315ad1e740d8a455d345310c23aa"
+                  },
+                  {
+                    "title": "CABIN HT and CABIN AIR Control Knobs",
+                    "detail": "OFF",
+                    "objectId": "8657b9deb69048e9800fd6c5fbdf1438"
+                  },
+                  {
+                    "title": "Airspeed",
+                    "detail": "100 KIAS",
+                    "objectId": "74f582637db5400c88281f6462fa2404",
+                    "note": "If fire is not extinguished, increase glide speed to find an airspeed, within airspeed limitations, which will provide an incombustible mixture"
+                  },
+                  {
+                    "title": "Forced Landing",
+                    "detail": "EXECUTE",
+                    "objectId": "aa0ed38eda2b4ad0b82ac09c65994401",
+                    "note": "refer to EMERGENCY LANDING WITHOUT ENGINE POWER"
+                  }
+                ],
+                "objectId": "44f3ac2cbf044227b3382825cf0f8203"
+              },
+              {
+                "title": "Electrical Fire In Flight",
+                "items": [
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "OFF",
+                    "objectId": "996d3cc1feb14c50a7c4150ced1f228b"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "3764414c92894050bfb4ca426271de6f",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "Cabin Vents",
+                    "detail": "CLOSED",
+                    "objectId": "2c0fb329a4c44dbc982b52f653a996cb"
+                  },
+                  {
+                    "title": "CABIN HT and CABIN AIR Control Knobs",
+                    "detail": "OFF",
+                    "objectId": "0fc6d865852c459e87fb49aa11176776"
+                  },
+                  {
+                    "title": "Fire Extinguisher",
+                    "detail": "ACTIVATE",
+                    "objectId": "eec47e9c227743c28e3d51afcec2020b"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "OFF",
+                    "objectId": "bc7aea5bb6884ba79fa9697951fe0c9d",
+                    "note": "BUS 1 and BUS 2"
+                  },
+                  {
+                    "title": "All Other Switches",
+                    "detail": "OFF",
+                    "objectId": "3ef0a7febd5a4f6288596f1bddedf82b",
+                    "note": "except MAGNETOS switch"
+                  },
+                  {
+                    "title": "WARNING",
+                    "objectId": "a0a649fc8ffb45fd86841d193114e789",
+                    "type": "comment",
+                    "detail": "AFTER THE FIRE EXTINGUISHER HAS BEEN USED, MAKE SURE THAT THE FIRE IS EXTINGUISHED BEFORE EXTERIOR AIR IS USED TO REMOVE SMOKE FROM THE CABIN."
+                  },
+                  {
+                    "title": "Cabin Vents",
+                    "detail": "OPEN",
+                    "objectId": "653f9d9ff0f34d90b3fe2551f87c1d21",
+                    "note": "when sure that fire is completely extinguished"
+                  },
+                  {
+                    "title": "CABIN HT and CABIN AIR Control Knobs",
+                    "detail": "ON",
+                    "objectId": "54419d4ce3dd4b7f88179116e121c5e1",
+                    "note": "when sure that fire is completely extinguished"
+                  },
+                  {
+                    "title": "IF FIRE HAS BEEN EXTINGUISHED",
+                    "objectId": "fb09c92928de48aba16e10d28c2f1f07",
+                    "type": "comment",
+                    "detail": "AND ELECTRICAL POWER IS NECESSARY FOR CONTINUED FLIGHT TO NEAREST SUITABLE AIRPORT or LANDING AREA"
+                  },
+                  {
+                    "title": "Circuit Breakers",
+                    "detail": "CHECK",
+                    "objectId": "54ea5fddc275422297ac5654b669976d",
+                    "note": "for OPEN circuit(s), do not reset"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "ON",
+                    "objectId": "62b9d9b315f04012ba17496985605613",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "ARM",
+                    "objectId": "4beac7ccff144c4c97c725a6e523fb31"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "ON",
+                    "objectId": "a1b8534839724ae48029d2fcb03e392b",
+                    "note": "BUS 1"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "ON",
+                    "objectId": "c4a3eaba7e2f43f2ba7c91dfa50b4ea6",
+                    "note": "BUS 2"
+                  }
+                ],
+                "objectId": "df51b0a6c3594c3cb92d59b7573fce98"
+              },
+              {
+                "title": "Cabin Fire",
+                "items": [
+                  {
+                    "title": "STBY BATT Switch",
+                    "detail": "OFF",
+                    "objectId": "c6a399c1de7f4d2a839d695e6b685496"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "23beca1d1be74c7da8f97f04386992e4",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "Cabin Vents",
+                    "detail": "CLOSED",
+                    "objectId": "6ddfb088135c4caf81feb5eb079e9f08"
+                  },
+                  {
+                    "title": "CABIN HT and CABIN AIR Control Knobs",
+                    "detail": "OFF",
+                    "objectId": "264ea96090e64e53b91e8a0b7ded2080"
+                  },
+                  {
+                    "title": "Fire Extinguisher",
+                    "detail": "ACTIVATE",
+                    "objectId": "100ccd9ed27c4d599d5afa8e5db99476"
+                  },
+                  {
+                    "title": "WARNING",
+                    "objectId": "25933ab02bce4672a290dc29b132c2a9",
+                    "type": "comment",
+                    "detail": "AFTER THE FIRE EXTINGUISHER HAS BEEN USED, MAKE SURE THAT THE FIRE IS EXTINGUISHED BEFORE EXTERIOR AIR IS USED TO REMOVE SMOKE FROM THE CABIN."
+                  },
+                  {
+                    "title": "Cabin Vents",
+                    "detail": "OPEN",
+                    "objectId": "7ab4c69f017148f4a854ec0630630eea",
+                    "note": "when sure that fire is completely extinguished"
+                  },
+                  {
+                    "title": "CABIN HT and CABIN AIR Control Knobs",
+                    "detail": "ON",
+                    "objectId": "94b02c4a42114f0ca12558b493358cff",
+                    "note": "when sure that fire is completely extinguished"
+                  },
+                  {
+                    "title": "Land",
+                    "detail": "AS SOON AS POSSIBLE",
+                    "objectId": "4bbb94e35f194e0a9b6f6280f8a4a463",
+                    "note": "to inspect for damage"
+                  }
+                ],
+                "objectId": "afdccf5696bc4e609da489bd1833766d"
+              },
+              {
+                "title": "Wing Fire",
+                "items": [
+                  {
+                    "title": "LAND and TAXI Light Switches",
+                    "detail": "OFF",
+                    "objectId": "43dae1ec3f1d481cbfa2dfe21a01dbc1"
+                  },
+                  {
+                    "title": "NAV Light Switch",
+                    "detail": "OFF",
+                    "objectId": "bd0cfc776a12420a8fc1e284c68df584"
+                  },
+                  {
+                    "title": "STROBE Light Switch",
+                    "detail": "OFF",
+                    "objectId": "fb195b9e5df542b78a56fbcd898389e0"
+                  },
+                  {
+                    "title": "PITOT HEAT Switch",
+                    "detail": "OFF",
+                    "objectId": "b3d37e2a779d449ba3549134f6e168f9"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "c2bdb235c8f94a4dba2c8f2abca1b2fe",
+                    "type": "comment",
+                    "detail": "Perform a sideslip to keep the flames away from the fuel tank and cabin. Land as soon as possible using flaps only as required for final approach and touchdown."
+                  }
+                ],
+                "objectId": "a15f2331ec474500aa87d8abe54f0485"
+              }
+            ],
+            "objectId": "bc5d772c71e1479fbb0ec56419364389"
+          },
+          {
+            "title": "Icing",
+            "items": [
+              {
+                "title": "Inadvertent Icing Encounter During Flight",
+                "items": [
+                  {
+                    "title": "PITOT HEAT Switch",
+                    "detail": "ON",
+                    "objectId": "5e3cef61df094f159549a4074468b406"
+                  },
+                  {
+                    "title": "Turn Back or Change Altitude",
+                    "objectId": "bc035f0758d14a58822787f58dea3817"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "to obtain an outside air temperature that is less conducive to icing",
+                    "objectId": "6598a5f4ebfd40bfb4ac95c24fcd40fb"
+                  },
+                  {
+                    "title": "CABIN HT Control Knob",
+                    "detail": "ON",
+                    "objectId": "ea5cb98744a14ceda3bb4243277c1731"
+                  },
+                  {
+                    "title": "Defroster Control Outlets",
+                    "detail": "OPEN",
+                    "objectId": "25d5025f85464aa0a529d785ec4034a9",
+                    "note": "to obtain maximum windshield defroster airflow"
+                  },
+                  {
+                    "title": "CABIN AIR Control Knob",
+                    "detail": "ADJUST",
+                    "objectId": "a78bf4034aee4dc28ab5ca4937b4c7a9",
+                    "note": "to obtain maximum defroster heat and airflow"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "Watch for signs of induction air filter icing. A loss of engine RPM could be caused by ice blocking the air intake filter. Adjust the throttle as necessary to hold engine RPM. Adjust mixture as necessary for any change in power settings.",
+                    "objectId": "9d60d57ff34745b7ae99f268176a75de"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "Plan a landing at the nearest airport. With an extremely rapid ice build-up, select a suitable off airport landing site.",
+                    "objectId": "275198713762417daf0bd34c3b8dd976"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "With an ice accumulation of 0.25 inch or more on the wing leading edges, be prepared for significantly higher power requirements, higher approach and stall speeds, and a longer landing roll.",
+                    "objectId": "029bacec04ad4c439115f17fbadfb47c"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "LEAVE RETRACTED",
+                    "objectId": "f38da3c5d1cf4510bf3d8d976b2a4ab1"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "With a severe ice build-up on the horizontal tail, the change in wing wake airflow direction caused by wing flap extension could result in a loss of elevator effectiveness.",
+                    "objectId": "16952f9258ca4efe9f2a8d19ea5f3b6f"
+                  },
+                  {
+                    "title": "Left Window",
+                    "detail": "OPEN",
+                    "objectId": "29036c3764e6460e8681cc8a0c69b23c"
+                  },
+                  {
+                    "title": "Windshield Ice",
+                    "detail": "REMOVE",
+                    "objectId": "10ac817246de4f4eb58c6676f5e29d04",
+                    "note": "If practical"
+                  },
+                  {
+                    "title": "Approach",
+                    "detail": "65 TO 75 KIAS",
+                    "objectId": "70cd0159fdd3480cbb3701303e924818",
+                    "note": "depending upon the amount of ice accumulation"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "Perform a landing approach using a forward slip, if necessary, for improved visibility.",
+                    "objectId": "724cc5fa220a410691217085e4b31fe7"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "Missed approaches should be avoided whenever possible because of severely reduced climb capability.",
+                    "objectId": "77f4a4097e324d78a73cc6c48c41526d"
+                  }
+                ],
+                "objectId": "107c20681b5e4afc93008fd605348595"
+              }
+            ],
+            "objectId": "b710cef0c1754d019662904ce3569194"
+          },
+          {
+            "title": "Static Source Blockage",
+            "items": [
+              {
+                "title": "Static Source Blockage",
+                "items": [
+                  {
+                    "type": "comment",
+                    "detail": "(ERRONEOUS INSTRUMENT READING SUSPECTED)",
+                    "objectId": "5a294872e96f4e08809e5c52e4fe62d0"
+                  },
+                  {
+                    "title": "ALT STATIC AIR Valve",
+                    "detail": "ON",
+                    "objectId": "2108e10edb2b4ac48f5ecd1b22ba1eb2"
+                  },
+                  {
+                    "title": "Cabin Vents",
+                    "detail": "CLOSED",
+                    "objectId": "95e1307fc1ac4761b09e37356611c085"
+                  },
+                  {
+                    "title": "CABIN HT and CABIN AIR Control Knobs",
+                    "detail": "ON",
+                    "objectId": "d1453b88e0d54be99fc81c7124f027f3"
+                  },
+                  {
+                    "title": "Airspeed",
+                    "detail": "MAINTAIN",
+                    "objectId": "93b2a5224a334cd3bd72ba9c40522018",
+                    "note": "Refer to Section 5, Figure 5-1 (Sheet 2) Airspeed Calibration, Alternate Static Source correction chart."
+                  }
+                ],
+                "objectId": "a3eb9e00bd174ee9b75d1b15949484fe"
+              }
+            ],
+            "objectId": "673f7c0e4ea24aeb8bb837269f2d4b95"
+          },
+          {
+            "title": "Excessive Fuel Vapor",
+            "items": [
+              {
+                "title": "Fuel Flow Stabilization Procedures",
+                "items": [
+                  {
+                    "type": "comment",
+                    "detail": "(If flow fluctuations of 1 GPH or more, or power surges occur.)",
+                    "objectId": "262deec4c9444f2fb3d49af1d0fbbdfd"
+                  },
+                  {
+                    "title": "FUEL PUMP Switch",
+                    "detail": "ON",
+                    "objectId": "f4a9c6502b1244b8beccd9fd30201316"
+                  },
+                  {
+                    "title": "Mixture Control",
+                    "detail": "ADJUST",
+                    "objectId": "3e58df781d784ec0a23ca97241998d4c"
+                  },
+                  {
+                    "title": "Fuel Selector Valve",
+                    "detail": "SELECT OPPOSITE TANK",
+                    "objectId": "a55302511a9344aeb73a951841513682",
+                    "note": "if vapor symptoms continue"
+                  },
+                  {
+                    "title": "FUEL PUMP Switch",
+                    "detail": "OFF",
+                    "objectId": "433e3e6636c6450983b72b91d686b418",
+                    "note": "after fuel flow has stabilized"
+                  }
+                ],
+                "objectId": "41ab3d5dd478463fae83e9df266504c8"
+              }
+            ],
+            "objectId": "a0c13d40e0634b9b9d50d8ab0f9f0a76"
+          },
+          {
+            "title": "Abnormal Landings",
+            "items": [
+              {
+                "title": "Landing With A Flat Main Tire",
+                "items": [
+                  {
+                    "title": "Approach",
+                    "detail": "NORMAL",
+                    "objectId": "fb3d4ef360924bc9af48ac249d40dba8"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "FULL",
+                    "objectId": "2325955212ff4b35b8ac648788d11065"
+                  },
+                  {
+                    "title": "Touchdown",
+                    "detail": "GOOD MAIN TIRE FIRST",
+                    "objectId": "e6eb79a3a50a4efd9c2e784270cc8525",
+                    "note": "hold airplane off flat tire as long as possible with aileron control"
+                  },
+                  {
+                    "title": "Directional Control",
+                    "detail": "MAINTAIN",
+                    "objectId": "dadf9ebdfc504a92b0143165a9380982",
+                    "note": "using brake on good wheel as required"
+                  }
+                ],
+                "objectId": "154c9d8cc47e43f9b7648e6061e5b9dd"
+              },
+              {
+                "title": "Landing With A Flat Nose Tire",
+                "items": [
+                  {
+                    "title": "Approach",
+                    "detail": "NORMAL",
+                    "objectId": "80e9534a363e47218f0610792d9f44e8"
+                  },
+                  {
+                    "title": "Wing Flaps",
+                    "detail": "AS REQUIRED",
+                    "objectId": "b346503eb8dd4627942b9516ec95103c",
+                    "note": "85 to 110 KIAS - Flaps UP - 10\u00ba \nBelow 85 KIAS - Flaps 10\u00b0 - FULL"
+                  },
+                  {
+                    "title": "Touchdown",
+                    "detail": "ON MAINS",
+                    "objectId": "c22592e3ad664120a4516b3621b9a8bf",
+                    "note": "hold nosewheel off the ground as long as possible"
+                  },
+                  {
+                    "title": "When Nosewheel Touches Down",
+                    "type": "comment",
+                    "objectId": "409021499bb446e29b8bca09dbfed5db"
+                  },
+                  {
+                    "title": "Full Up Elevator",
+                    "detail": "MAINTAIN",
+                    "objectId": "a273dfeaab924b1da957682cde2f7157",
+                    "note": "Maintain as airplane slows to stop"
+                  }
+                ],
+                "objectId": "e168281ff79841599a442058ba6fe853"
+              }
+            ],
+            "objectId": "eec63d4246f04c26a9f258868a0ae2d0"
+          },
+          {
+            "title": "Electrical Power Supply System Malfunctions",
+            "items": [
+              {
+                "title": "High Volts or Amps More Than 40",
+                "items": [
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "159b270f781742479a9be404b885aa67",
+                    "note": "ALT Only"
+                  },
+                  {
+                    "title": "REDUCE Electrical Load IMMEDIATELY",
+                    "objectId": "bb26776371a74b9ab0d34fb8086f5575",
+                    "type": "comment",
+                    "detail": "as follows:"
+                  },
+                  {
+                    "title": "PITOT HEAT Switch",
+                    "detail": "OFF",
+                    "objectId": "41a8d157bb3342e5ba005be35e3cb207"
+                  },
+                  {
+                    "title": "BEACON Light Switch",
+                    "detail": "OFF",
+                    "objectId": "aad8887f96ed4f9a9a88c38b0a37b8c6"
+                  },
+                  {
+                    "title": "LAND Light Switch",
+                    "detail": "OFF",
+                    "objectId": "4afec63d4159457e8ffb988dfb4ffe43",
+                    "note": "use as required for landing"
+                  },
+                  {
+                    "title": "TAXI Light Switch",
+                    "detail": "OFF",
+                    "objectId": "a335012b66894c298d39bbeb83e3a594"
+                  },
+                  {
+                    "title": "NAV Light Switch",
+                    "detail": "OFF",
+                    "objectId": "906133e79f6b400790e13baef22ec5ba"
+                  },
+                  {
+                    "title": "STROBE Light Switch",
+                    "detail": "OFF",
+                    "objectId": "929c3a3354ab44b7b978c7320bfcaa38"
+                  },
+                  {
+                    "title": "CABIN PWR 12V Switch",
+                    "detail": "OFF",
+                    "objectId": "f78db96a1bee40bc8f3f188fbfdd8cb8"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "92c58b4fc9ef4409bc7a25418202c8bb",
+                    "type": "comment",
+                    "detail": "\u2022 The main battery supplies electrical power to the main and essential buses until M BUS VOLTS decreases below 20 volts. When M BUS VOLTS falls below 20 volts, the standby battery system will automatically supply electrical power to the essential bus for at least 30 minutes.\n\n\u2022 Select COM1 MIC and NAV1 on the audio panel and tune to the active frequency before setting AVIONICS BUS 2 to OFF. if COM2 MIC and NAV2 are selected when AVIONICS BUS 2 is set to OFF, the COM and NAV radios cannot be tuned."
+                  },
+                  {
+                    "title": "COM1 and NAV1",
+                    "detail": "TUNE TO ACTIVE FREQUENCY",
+                    "objectId": "1645060614d84318be1942587cf7c855"
+                  },
+                  {
+                    "title": "COM1 MIC and NAV1",
+                    "detail": "SELECT",
+                    "objectId": "f65e6531de494766914b5c9a796c2b05",
+                    "note": "COM2 MIC and NAV2 will be inoperative once AVIONICS BUS 2 is selected to OFF"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "626e591a2b5841c783c3420a952f338b",
+                    "type": "comment",
+                    "detail": "When AVIONICS BUS 2 is set to OFF, the following items will not operate:\n\nAutopilot, Audio Panel, COMM 2, NAV 2, Transponder, MFD"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "OFF",
+                    "objectId": "566eb10a8ad64c949edaf88f13cbc308",
+                    "note": "BUS 2. KEEP ON if in clouds"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "7f81da027a2047ff9f9a2337a200ecf4",
+                    "type": "comment",
+                    "detail": "Make sure a successful landing is possible before extending flaps. The flap motor is a large electrical load during operation."
+                  },
+                  {
+                    "title": "Land",
+                    "detail": "AS AOON AS PRACTICAL",
+                    "objectId": "50e2d4fd94a74f1d96237797b2d88847"
+                  }
+                ],
+                "objectId": "5766345bf2b54d94a72393e235601e34"
+              },
+              {
+                "title": "Low Volts Annunciator Comes On Below 1000 Rpm",
+                "items": [
+                  {
+                    "title": "Throttle Control",
+                    "detail": "1000 RPM",
+                    "objectId": "5d3c48181e0a41b0ad54adf3ddde1a54"
+                  },
+                  {
+                    "title": "LOW VOLTS Annunciator",
+                    "detail": "CHECK OFF",
+                    "objectId": "31ee31fe294f413da050130627badf50"
+                  },
+                  {
+                    "title": "LOW VOLTS ANNUNCIATOR STAYS ON AT 1000 RPM:",
+                    "type": "comment",
+                    "objectId": "49ea774f86ae4829a50c657d70f509a5"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "Authorized maintenance personnel must perform electrical system inspection prior to next flight.",
+                    "objectId": "9c9d4af6cada407cac394664ffbe3cac"
+                  }
+                ],
+                "objectId": "9052f30037994ae4b1892ecd9c7be624"
+              },
+              {
+                "title": "Low Volts Annunciator Comes On or Does Not Go Off At Higher Rpm",
+                "items": [
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "9fccc51bbed84019b81ab6d95ba741c2",
+                    "note": "ALT Only"
+                  },
+                  {
+                    "title": "ALT FIELD Circuit Breaker",
+                    "detail": "CHECK IN",
+                    "objectId": "6cb374bf886d4822935b47c43dafcad5"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "ON",
+                    "objectId": "54efe30045e642639a1a59e19c674352",
+                    "note": "ALT and BAT"
+                  },
+                  {
+                    "title": "LOW VOLTS Annunciator",
+                    "detail": "CHECK OFF",
+                    "objectId": "b7a992753a1e4ab2a04baa2d46cab519"
+                  },
+                  {
+                    "title": "M BUS VOLTS",
+                    "detail": "CHECK 27.5 V MINIMUM",
+                    "objectId": "2c02cbb142ce447190e9820bc48e48e3"
+                  },
+                  {
+                    "title": "M BATT AMPS",
+                    "detail": "CHECK CHARGING (+)",
+                    "objectId": "b94bc59e40b54fc3aa1efc444b4d0535"
+                  },
+                  {
+                    "title": "IF LOW VOLTS ANNUNCIATOR REMAINS ON",
+                    "type": "comment",
+                    "objectId": "5bf87c03d0284f17aea5993013cc6b86"
+                  },
+                  {
+                    "title": "MASTER Switch",
+                    "detail": "OFF",
+                    "objectId": "589d52c3c2724b7b9ede956aa2b0627f",
+                    "note": "ALT Only"
+                  },
+                  {
+                    "title": "Electrical Load - REDUCE IMMEDIATELY as follows:",
+                    "type": "comment",
+                    "objectId": "0d063afa7fc348c09a49bda0780db657"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "OFF",
+                    "objectId": "3ef1cbf557ee41b28d98d5f0967a41f0",
+                    "note": "BUS 1"
+                  },
+                  {
+                    "title": "PITOT HEAT Switch",
+                    "detail": "OFF",
+                    "objectId": "a0c4671b24254d69a1e94b1e013d5fab"
+                  },
+                  {
+                    "title": "BEACON Light Switch",
+                    "detail": "OFF",
+                    "objectId": "004e5ac94b0446de8361741bcc879891"
+                  },
+                  {
+                    "title": "LAND Light Switch",
+                    "detail": "OFF",
+                    "objectId": "bbec96cc55534dd3ada4e420459277f5",
+                    "note": "use as required for landing"
+                  },
+                  {
+                    "title": "TAXI Light Switch",
+                    "detail": "OFF",
+                    "objectId": "e632ffab139b47bd8f7c9a0d1feb0673"
+                  },
+                  {
+                    "title": "NAV Light Switch",
+                    "detail": "OFF",
+                    "objectId": "9f41961dd69b45a4a26b7cac45f9ef39"
+                  },
+                  {
+                    "title": "STROBE Light Switch",
+                    "detail": "OFF",
+                    "objectId": "317f318742c04feab318a076bd563de8"
+                  },
+                  {
+                    "title": "CABIN PWR 12V Switch",
+                    "detail": "OFF",
+                    "objectId": "83903b60a6c049db8162491933c02cfa"
+                  },
+                  {
+                    "title": "IF LOW VOLTS ANNUNCIATOR REMAINS ON:",
+                    "type": "comment",
+                    "objectId": "9a866c58b6354219b14da4d29a8a9fad"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "67b9b580f8574752867d760b0c9e298b",
+                    "type": "comment",
+                    "detail": "\u2022 The main battery supplies electrical power to the main and essential buses until M BUS VOLTS decreases below 20 volts. When M BUS VOLTS falls below 20 volts, the standby battery system will automatically supply electrical power to the essential bus for at least 30 minutes.\n\n\u2022 Select COM1 MIC and NAV1 on the audio panel and tune to the active frequency before setting AVIONICS BUS 2 to OFF. if COM2 MIC and NAV2 are selected when AVIONICS BUS 2 is set to OFF, the COM and NAV radios cannot be tuned."
+                  },
+                  {
+                    "title": "COM1 and NAV1",
+                    "detail": "TUNE TO ACTIVE FREQUENCY",
+                    "objectId": "3b4a7edfde704f21b32aa69d77e40ac8"
+                  },
+                  {
+                    "title": "COM1 MIC and NAV1",
+                    "detail": "SELECT",
+                    "objectId": "ddc03c5812f844c8a9fb03e90e7917a7",
+                    "note": "COM2 MIC and NAV2 will be inoperative once AVIONICS BUS 2 is selected to OFF"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "1318fef08dad4c22a2316d722c5fe9c3",
+                    "type": "comment",
+                    "detail": "When AVIONICS BUS 2 is set to OFF, the following items will not operate:\nAutopilot, Audio Panel, COMM 2, NAV 2, Transponder, MFD"
+                  },
+                  {
+                    "title": "AVIONICS Switch",
+                    "detail": "OFF",
+                    "objectId": "ff9bbdd5e1974cf8b9f0bf8a89099962",
+                    "note": "BUS 2. KEEP ON if in clouds"
+                  },
+                  {
+                    "title": "Land",
+                    "detail": "AS SOON AS PRACTICAL",
+                    "objectId": "936ca006fd6e4d66b5344617fe66e032"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "cb1b9cff08e94d95a0afda455422afa8",
+                    "type": "comment",
+                    "detail": "Make sure a successful landing is possible before extending flaps. The flap motor is a large electrical load during operation."
+                  }
+                ],
+                "objectId": "2ec25fe6d5e5433ba98bee12bbbd651c"
+              }
+            ],
+            "objectId": "2a0f677c1ee34bb9b3a98a9df61b8fac"
+          },
+          {
+            "title": "Air Data System Failure",
+            "items": [
+              {
+                "title": "Red X - PFD Airspeed Indicator",
+                "items": [
+                  {
+                    "title": "ADC/AHRS Circuit Breakers",
+                    "detail": "CHECK IN",
+                    "objectId": "c65e26f48b1b4c6ba5f017e0c16bf706"
+                  },
+                  {
+                    "title": "Standby Airspeed Indicator",
+                    "detail": "USE FOR AIRSPEED INFORMATION",
+                    "objectId": "3a8bd53de5f441b8a3a10489f7571f44"
+                  }
+                ],
+                "objectId": "783c74ab0f7d4640ab5bdb1450b2df64"
+              },
+              {
+                "title": "Red X - PFD Altitude Indicator",
+                "items": [
+                  {
+                    "title": "ADC/AHRS Circuit Breakers",
+                    "detail": "CHECK IN",
+                    "objectId": "e892c09495b74bcd8f5d61aef5595889"
+                  },
+                  {
+                    "title": "Standby Altimeter",
+                    "detail": "CHECK CURRENT BAROMETRIC PRESSURE SET.",
+                    "objectId": "397f69f67c734170927d91258d1fa19b",
+                    "note": "USE FOR ALTITUDE INFORMATION."
+                  }
+                ],
+                "objectId": "8b546c1ca03d4ec0bf397ba7cc0ab88f"
+              }
+            ],
+            "objectId": "3f43cb6cab364e7a8c749ac4a952467a"
+          },
+          {
+            "title": "Attitude And Heading Reference System (Ahrs) Failure",
+            "items": [
+              {
+                "title": "Red X - PFD Attitude Indicator",
+                "items": [
+                  {
+                    "title": "ADC/AHRS Circuit Breakers",
+                    "detail": "CHECK IN",
+                    "objectId": "a425f86e6db54d0ea428162c123e6165"
+                  },
+                  {
+                    "title": "Standby Attitude Indicator",
+                    "detail": "USE FOR ATTITUDE INFORMATION",
+                    "objectId": "777ec17817c9481c84e3dd868e4008a9"
+                  }
+                ],
+                "objectId": "82a600784d1e4d01a038dc4d6c5a165f"
+              },
+              {
+                "title": "Red X - Horizontal Situation Indicator (HSI)",
+                "items": [
+                  {
+                    "title": "ADC/AHRS Circuit Breakers",
+                    "detail": "CHECK IN",
+                    "objectId": "6657b8c036224218ae7fa08c009631dc"
+                  },
+                  {
+                    "title": "Non-Stabilized Magnetic Compass",
+                    "detail": "USE FOR HEADING INFORMATION",
+                    "objectId": "971fdc1b4ed6420f9913e250ba3af991"
+                  }
+                ],
+                "objectId": "e1910481270b445eb7e668fe522119f6"
+              }
+            ],
+            "objectId": "014e1c9b0a0940df959f9676fec9e13a"
+          },
+          {
+            "title": "Autopilot Or Electric Trim Failure",
+            "items": [
+              {
+                "title": "Ap or Ptrm Annunciator(s) Come On",
+                "items": [
+                  {
+                    "title": "Control Wheel",
+                    "detail": "GRASP FIRMLY",
+                    "objectId": "253409ca360e408fb0f12037e0dfd7f6",
+                    "note": "regain control of airplane"
+                  },
+                  {
+                    "title": "WARNING",
+                    "objectId": "56208c3fde4c4d5793caba2eaaf65d42",
+                    "type": "comment",
+                    "detail": "FOLLOWING AN AUTOPILOT, AUTOTRIM or MANUAL ELECTRIC TRIM SYSTEM MALFUNCTION, DO NOT ENGAGE THE AUTOPILOT UNTIL THE CAUSE OF THE MALFUNCTION HAS BEEN CORRECTED."
+                  },
+                  {
+                    "title": "A/P TRIM DISC Button",
+                    "detail": "PRESS AND HOLD",
+                    "objectId": "37a5ec39a2db48b1ab1bf3c042c1bc53",
+                    "note": "throughout recovery"
+                  },
+                  {
+                    "title": "Elevator Trim Control",
+                    "detail": "ADJUST MANUALLY",
+                    "objectId": "56ff3e4a2b0e4d78a14cbaed45e46016"
+                  },
+                  {
+                    "title": "AUTOPILOT Circuit Breaker",
+                    "detail": "OPEN",
+                    "objectId": "76833484d5004f7b8ac2037fc62898d2",
+                    "note": "pull out"
+                  },
+                  {
+                    "title": "A/P TRIM DISC Button",
+                    "detail": "RELEASE",
+                    "objectId": "a14f09bbe35448b9ab7fc47ca563ae84"
+                  }
+                ],
+                "objectId": "d8a3267795514a9483a35c434e975c95"
+              }
+            ],
+            "objectId": "145aed0a7dec4ad3b760d7d71ea2646c"
+          },
+          {
+            "title": "Vacuum System Failure",
+            "items": [
+              {
+                "title": "Low Vacuum Annunciator Comes On",
+                "items": [
+                  {
+                    "title": "Vacuum Indicator (VAC)",
+                    "detail": "CHECK EIS ENGINE PAGE",
+                    "objectId": "1c14e0ba4b8e4d41a01da288358946ff",
+                    "note": "make sure vacuum pointer is in green band limits"
+                  },
+                  {
+                    "title": "CAUTION",
+                    "objectId": "d58437a7b2ce42608225d1072b33bf3c",
+                    "type": "comment",
+                    "detail": "IF VACUUM POINTER IS OUT OF THE GREEN BAND DURING FLIGHT or THE GYRO FLAG IS SHOWN ON THE STANDBY ATTITUDE INDICATOR, THE STANDBY ATTITUDE INDICATOR MUST NOT BE USED FOR ATTITUDE INFORMATION."
+                  }
+                ],
+                "objectId": "fde291663143498b84662ef9154653f2"
+              }
+            ],
+            "objectId": "41118864a71541d0a09431962840a829"
+          },
+          {
+            "title": "High Carbon Monoxide (Co) Level Advisory",
+            "items": [
+              {
+                "title": "Co Lvl High Annunciator Comes On",
+                "items": [
+                  {
+                    "title": "CABIN HT Control Knob",
+                    "detail": "OFF",
+                    "objectId": "ad95fae9e1264d00b9b2f445a248cb2f"
+                  },
+                  {
+                    "title": "CABIN AIR Control Knob",
+                    "detail": "ON",
+                    "objectId": "3db0772baf534d9f9be7fe131c9fe8c7"
+                  },
+                  {
+                    "title": "Cabin Vents",
+                    "detail": "OPEN",
+                    "objectId": "d3905789237649cd88c1006fcbc3fd5e"
+                  },
+                  {
+                    "title": "Cabin Windows",
+                    "detail": "OPEN",
+                    "objectId": "09a72ce3525c4496913b3b4e87407338",
+                    "note": "163 KIAS maximum windows open speed"
+                  },
+                  {
+                    "title": "CO LVL HIGH ANNUNCIATOR REMAINS ON:",
+                    "type": "comment",
+                    "objectId": "f5fc8e0546f34ba09a72a35ef141dbb3"
+                  },
+                  {
+                    "title": "Land",
+                    "detail": "AS SOON AS PRACTICAL",
+                    "objectId": "4220f4d2a46a4590ba101092418280cf"
+                  }
+                ],
+                "objectId": "e3f3f50f9c4d465d974feaf4cbe5f0fc"
+              }
+            ],
+            "objectId": "051e79972c8544458f0eb08f5ec7489e"
+          },
+          {
+            "title": "Emergency Operation In Clouds",
+            "items": [
+              {
+                "title": "Executing A 180\u00b0 Turn In Clouds (AHRS Failed)",
+                "items": [
+                  {
+                    "type": "comment",
+                    "detail": "Upon inadvertently entering the clouds, an immediate turn to reverse course and return to VFR conditions should be made as follows:",
+                    "objectId": "03c870b6ad3947699e473316d6c0364c"
+                  },
+                  {
+                    "title": "Non-Stabilized Magnetic Compass Heading",
+                    "detail": "NOTE",
+                    "objectId": "0cad762f1de84814ad7751fcaddafc7e"
+                  },
+                  {
+                    "title": "15\u00ba Bank Left Turn",
+                    "detail": "INITIATE",
+                    "objectId": "4471bf98cd5a46339a2d27e3016ce61a",
+                    "note": "Using the standby attitude indicator. Keep feet off rudder pedals. Maintain altitude and 15\u00b0 bank angle. Continue the turn for 60 seconds, then roll back to level flight."
+                  },
+                  {
+                    "title": "Turn Accuracy",
+                    "detail": "VERIFY",
+                    "objectId": "0463505549ba483ebc4d40684afb4479",
+                    "note": "When the compass card becomes sufficiently stable, check the accuracy of the turn by verifying that the compass heading approximates the reciprocal of the original heading."
+                  },
+                  {
+                    "title": "Heading",
+                    "detail": "ADJUST AS NECESSARY",
+                    "objectId": "070d1978c86d40849e4b05ce8ffb3b10",
+                    "note": "keep the wings level and use the rudder to make skidding turns (the compass will read more accurately) to complete the course reversal."
+                  },
+                  {
+                    "title": "Altitude and Airspeed",
+                    "detail": "MAINTAIN",
+                    "objectId": "c9a7d8338dd941189b4f4220f8f66ac4"
+                  }
+                ],
+                "objectId": "a4c701a89d0d43caa0e78976e6fff819"
+              },
+              {
+                "title": "Emergency Descent Through Clouds (AHRS Failed)",
+                "items": [
+                  {
+                    "type": "comment",
+                    "detail": "When returning to VFR flight after a 180\u00b0 turn is not practical, a descent through the clouds to VFR conditions below may be appropriate. if possible, obtain an ATC clearance for an emergency descent through the clouds.",
+                    "objectId": "e578fea9b3454808869bbd8a9d0f91ad"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "Choose an easterly or westerly heading to minimize non-stabilized magnetic compass card sensitivity. Occasionally check the compass heading and make minor corrections to hold an approximate course. The autopilot will not operate if the AHRS unit fails. The pilot must manually fly the airplane without AHRS input.\n\nBefore descending into the clouds, prepare for a stabilized descent as follows:",
+                    "objectId": "361257b3745f4eb4b6c0cfd4e67c6a36"
+                  },
+                  {
+                    "title": "MIXTURE",
+                    "detail": "FULL RICH",
+                    "objectId": "4ec12b23983b4b49ab643b8124db5fe8"
+                  },
+                  {
+                    "title": "Pitot Heat",
+                    "detail": "ON",
+                    "objectId": "0435407b289244b381c961c79683e877"
+                  },
+                  {
+                    "title": "Power",
+                    "detail": "SET",
+                    "objectId": "460af200a9094b06b64da858a592cdbb",
+                    "note": "for 500 to 800 fpm descent"
+                  },
+                  {
+                    "title": "Elevator Trim",
+                    "detail": "SET",
+                    "objectId": "d0e9edda81554146bc86e1e70f6bf89e",
+                    "note": "for a stabilized descent at 80 KIAS."
+                  },
+                  {
+                    "title": "Wings",
+                    "detail": "KEEP LEVEL",
+                    "objectId": "6e9218af9f2843a1bae66d7baa665bc3"
+                  },
+                  {
+                    "title": "Compass Card",
+                    "detail": "MONITOR FOR MOVEMENT",
+                    "objectId": "be816c494700417899d00bafcb9d32ab",
+                    "note": "make cautious corrections with rudder to stop the turn."
+                  },
+                  {
+                    "title": "Upon breaking out of clouds:",
+                    "type": "comment",
+                    "objectId": "2ef00b71c3b744a7b1fefb34ce385044"
+                  },
+                  {
+                    "title": "Normal Cruising Flight",
+                    "detail": "RESUME",
+                    "objectId": "6c3d0eba6fe6483689094aa2128c8d02"
+                  }
+                ],
+                "objectId": "83f67e5e18d24acd9426e2e9017d9afc"
+              },
+              {
+                "title": "Recovery From Spiral Dive In The Clouds (AHRS Failed)",
+                "items": [
+                  {
+                    "title": "If a spiral is entered while in the clouds:",
+                    "type": "comment",
+                    "objectId": "cf6256c7e7a04041b18bcedced60565f"
+                  },
+                  {
+                    "title": "Throttle",
+                    "detail": "IDLE",
+                    "objectId": "e4062d25bc6f40bb9f7f3da0daf7ed77"
+                  },
+                  {
+                    "title": "Feet",
+                    "detail": "REMOVE FROM RUDDER PEDALS",
+                    "objectId": "9325962f13344d1880697b83c11b6c51"
+                  },
+                  {
+                    "title": "Wings",
+                    "detail": "LEVEL",
+                    "objectId": "37009baad51c41019dcc228590ae6646"
+                  },
+                  {
+                    "title": "Elevator Back Pressure",
+                    "detail": "APPLY CAUTIOUSLY",
+                    "objectId": "12cdc263c06247f4880d0d24affeadaa",
+                    "note": "to slowly reduce the airspeed to 80 KIAS."
+                  },
+                  {
+                    "title": "Elevator Trim",
+                    "detail": "SET",
+                    "objectId": "738a185e29a844f58566353c6112ef4d",
+                    "note": "to maintain an 80 KIAS glide."
+                  },
+                  {
+                    "title": "Wings",
+                    "detail": "LEVEL",
+                    "objectId": "2aae755459914946b50a276f82cbe881"
+                  },
+                  {
+                    "type": "comment",
+                    "detail": "Resume Emergency Descent Through The Clouds procedure.",
+                    "objectId": "4ce519c34bf34fd7ab105f19f0d703e2"
+                  },
+                  {
+                    "title": "Upon breaking out of clouds:",
+                    "type": "comment",
+                    "objectId": "c0f5aa4435d3481284cc4f47b296d10d"
+                  },
+                  {
+                    "title": "Normal Cruising Flight",
+                    "detail": "RESUME",
+                    "objectId": "742f724405b54f3aa302895b6cf90261"
+                  }
+                ],
+                "objectId": "56173fc83070444fb2020f03c9f09355"
+              }
+            ],
+            "objectId": "5880d09b10a74b45a42900761176c4f2"
+          },
+          {
+            "title": "Spins",
+            "items": [
+              {
+                "title": "Spin Recovery",
+                "items": [
+                  {
+                    "title": "Should an inadvertent spin occur",
+                    "objectId": "7a8b877c7dac4329a9a10ae31cb8011a",
+                    "type": "comment",
+                    "detail": "the following recovery procedure should be used:"
+                  },
+                  {
+                    "title": "Throttle",
+                    "detail": "IDLE",
+                    "objectId": "2d19ac8c9ed14779b4df887fced88d44"
+                  },
+                  {
+                    "title": "Ailerons",
+                    "detail": "NEUTRAL",
+                    "objectId": "f2bf7a7d9b5c4a67b3206ea4b8261e77"
+                  },
+                  {
+                    "title": "Rudder",
+                    "detail": " OPPOSITE DIRECTION OF ROTATION.",
+                    "objectId": "133335087d8a48cbb579e962ed0e28f1"
+                  },
+                  {
+                    "title": "Elevator Control",
+                    "detail": "FORWARD",
+                    "objectId": "d92c91fc56fc47c1a31d4aa3ecce2f8f",
+                    "note": "BRISKLY FORWARD FAR ENOUGH TO BREAK THE STALL. Full down elevator may be required at aft center of gravity loadings to assure optimum recoveries."
+                  },
+                  {
+                    "title": "CONTROL INPUTS",
+                    "detail": "HOLD UNTIL ROTATION STOPS.",
+                    "objectId": "05c05e5777b4418fb427b7ec77175927",
+                    "note": "Premature relaxation of the control inputs may extend the recovery."
+                  },
+                  {
+                    "title": "As Rotation Stops:",
+                    "type": "comment",
+                    "objectId": "a40bb5bce4a44f99bca4dd6b4cdc0de4"
+                  },
+                  {
+                    "title": "Rudder",
+                    "detail": "NEUTRAL",
+                    "objectId": "abcd076ef7374f76a827d8f5bd9cdd10"
+                  },
+                  {
+                    "title": "Normal Flight",
+                    "detail": "RESUME",
+                    "objectId": "0e7135eed3c44516b4fdbc9b32d06a2f"
+                  },
+                  {
+                    "title": "NOTE",
+                    "objectId": "b0b4c45a46c64d6dbc4fcc6d9849489a",
+                    "type": "comment",
+                    "detail": "If the rate of the spin makes determining the direction of rotation difficult, the magenta turn rate indicator at the top of the HSI compass card will show the rate and direction of the turn. The HSI compass card will rotate in the opposite direction. Hold opposite rudder to the turn vector direction."
+                  }
+                ],
+                "objectId": "3f92e315f181400f8212af4f279a21fb"
+              }
+            ],
+            "objectId": "29324d2e853b4db2a97734eba00c0aa7"
+          }
+        ],
+        "objectId": "a75fc000402a4b528807fc810b19fbf5"
+      }
+    ]
+  }
+}
